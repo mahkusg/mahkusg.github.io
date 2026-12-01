@@ -89,7 +89,7 @@
    "8": 1800,
    "9": 1374,
    "10": 886,
-   "11": 514,
+   "11": 523,
    "12": null
   }
  },
@@ -99,7 +99,7 @@
   "2023": 17060,
   "2024": 16390,
   "2025": 16070,
-  "2026": 15715
+  "2026": 15724
  },
  "calendar": [
   {
@@ -224,22 +224,20 @@
   },
   {
    "month": "2026-11",
-   "status": "partial",
-   "likely": 531,
-   "low": 526,
-   "high": 535,
-   "avg": 640,
-   "median": 650,
-   "min": 460,
-   "max": 800,
-   "fraction": null,
-   "actual_kwh": 514,
-   "actual_days": 29
+   "status": "actual",
+   "likely": 523,
+   "low": 523,
+   "high": 523,
+   "avg": null,
+   "median": null,
+   "min": null,
+   "max": null,
+   "fraction": null
   },
   {
    "month": "2026-12",
    "status": "forecast",
-   "likely": 325,
+   "likely": 327,
    "low": 265,
    "high": 410,
    "avg": 412,
@@ -253,7 +251,7 @@
   {
    "month": "2026-12",
    "status": "forecast",
-   "likely": 325,
+   "likely": 327,
    "low": 265,
    "high": 410,
    "avg": 412,
@@ -265,7 +263,7 @@
   {
    "month": "2027-01",
    "status": "forecast",
-   "likely": 520,
+   "likely": 525,
    "low": 474,
    "high": 621,
    "avg": 628,
@@ -277,7 +275,7 @@
   {
    "month": "2027-02",
    "status": "forecast",
-   "likely": 711,
+   "likely": 717,
    "low": 561,
    "high": 869,
    "avg": 878,
@@ -373,7 +371,7 @@
   {
    "month": "2027-10",
    "status": "forecast",
-   "likely": 884,
+   "likely": 891,
    "low": 749,
    "high": 1074,
    "avg": 1085,
@@ -385,8 +383,8 @@
   {
    "month": "2027-11",
    "status": "forecast",
-   "likely": 500,
-   "low": 371,
+   "likely": 504,
+   "low": 379,
    "high": 634,
    "avg": 640,
    "median": 650,
@@ -556,13 +554,13 @@
  "pge_year_label": "Oct 27 2025 - Oct 26 2026",
  "totals": {
   "calendar": {
-   "likely": 16056,
-   "low": 15992,
-   "high": 16147
+   "likely": 16052,
+   "low": 15989,
+   "high": 16135
   },
   "next12": {
-   "likely": 15949,
-   "low": 14724,
+   "likely": 15973,
+   "low": 14731,
    "high": 16825
   },
   "pge_year": {
@@ -571,9 +569,9 @@
    "high": 15965
   }
  },
- "ratio_low_sun": 0.861,
+ "ratio_low_sun": 0.868,
  "ratio_high_sun": 0.989,
  "degradation": 0.005,
- "ytd_kwh": 15715,
- "ytd_through": "2026-11-29"
+ "ytd_kwh": 15724,
+ "ytd_through": "2026-11-30"
 }

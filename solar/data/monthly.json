@@ -875,12 +875,12 @@
  },
  {
   "month": "2026-11",
-  "solar": 514.0,
-  "home": 873.0,
-  "powerwall": 321.0,
-  "grid_in": 624.5,
-  "grid_out": 126.0,
-  "net_grid": 498.5,
+  "solar": 523.0,
+  "home": 902.0,
+  "powerwall": 324.0,
+  "grid_in": 646.8,
+  "grid_out": 128.0,
+  "net_grid": 518.8,
   "ev": 97.7,
   "meter": false
  }
