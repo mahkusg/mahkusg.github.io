@@ -1,6 +1,6 @@
 {
  "current_year": 2026,
- "last_actual": "2026-11",
+ "last_actual": "2026-12",
  "prior_years": [
   2022,
   2023,
@@ -90,7 +90,7 @@
    "9": 1374,
    "10": 886,
    "11": 523,
-   "12": null
+   "12": 18
   }
  },
  "annual": {
@@ -99,7 +99,7 @@
   "2023": 17060,
   "2024": 16390,
   "2025": 16070,
-  "2026": 15724
+  "2026": 15742
  },
  "calendar": [
   {
@@ -236,35 +236,23 @@
   },
   {
    "month": "2026-12",
-   "status": "forecast",
-   "likely": 327,
-   "low": 265,
-   "high": 410,
-   "avg": 412,
-   "median": 445,
-   "min": 280,
-   "max": 480,
+   "status": "actual",
+   "likely": 18,
+   "low": 18,
+   "high": 18,
+   "avg": null,
+   "median": null,
+   "min": null,
+   "max": null,
    "fraction": null
   }
  ],
  "next12": [
   {
-   "month": "2026-12",
-   "status": "forecast",
-   "likely": 327,
-   "low": 265,
-   "high": 410,
-   "avg": 412,
-   "median": 445,
-   "min": 280,
-   "max": 480,
-   "fraction": null
-  },
-  {
    "month": "2027-01",
    "status": "forecast",
-   "likely": 525,
-   "low": 474,
+   "likely": 470,
+   "low": 470,
    "high": 621,
    "avg": 628,
    "median": 620,
@@ -275,7 +263,7 @@
   {
    "month": "2027-02",
    "status": "forecast",
-   "likely": 717,
+   "likely": 642,
    "low": 561,
    "high": 869,
    "avg": 878,
@@ -371,7 +359,7 @@
   {
    "month": "2027-10",
    "status": "forecast",
-   "likely": 891,
+   "likely": 798,
    "low": 749,
    "high": 1074,
    "avg": 1085,
@@ -383,13 +371,25 @@
   {
    "month": "2027-11",
    "status": "forecast",
-   "likely": 504,
+   "likely": 451,
    "low": 379,
    "high": 634,
    "avg": 640,
    "median": 650,
    "min": 460,
    "max": 800,
+   "fraction": null
+  },
+  {
+   "month": "2027-12",
+   "status": "forecast",
+   "likely": 292,
+   "low": 168,
+   "high": 408,
+   "avg": 412,
+   "median": 445,
+   "min": 280,
+   "max": 480,
    "fraction": null
   }
  ],
@@ -554,14 +554,14 @@
  "pge_year_label": "Oct 27 2025 - Oct 26 2026",
  "totals": {
   "calendar": {
-   "likely": 16052,
-   "low": 15989,
-   "high": 16135
+   "likely": 15742,
+   "low": 15742,
+   "high": 15742
   },
   "next12": {
-   "likely": 15973,
-   "low": 14731,
-   "high": 16825
+   "likely": 15663,
+   "low": 14630,
+   "high": 16823
   },
   "pge_year": {
    "likely": 15965,
@@ -569,9 +569,9 @@
    "high": 15965
   }
  },
- "ratio_low_sun": 0.868,
+ "ratio_low_sun": 0.778,
  "ratio_high_sun": 0.989,
  "degradation": 0.005,
- "ytd_kwh": 15724,
- "ytd_through": "2026-11-30"
+ "ytd_kwh": 15742,
+ "ytd_through": "2026-12-31"
 }
