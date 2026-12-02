@@ -187,14 +187,14 @@ const NARROW = window.innerWidth < 600;   // phones: shorter labels, fewer on-ba
     };
     if (TC.lifetime && TC.lifetime.rows) {   // lifetime savings: bars per true-up year, running total written inside each bar (single $0-based axis)
       const L = TC.lifetime, R = L.rows; let run = 0;
-      const x = NARROW ? R.map(r => { const a = r.label.match(/20(\d\d)/g); const mo = r.label.match(/^(\w{3}) \d{4} - (\w{3})/); return (r.partial ? mo[1] + '–' + mo[2] + ' ' + a[0] : a[0] + '–' + a[1]) + (r.partial ? '*' : r.forecast ? ' (f)' : ''); }) : R.map(r => r.label.replace(/(\w{3}) 20(\d\d)/g, '$1 $2').replace(' - ', ' \u2013<br>') + (r.partial ? '<br>(partial year)' : r.forecast ? '<br>(forecast)' : ''));
+      const x = NARROW ? R.map(r => { const a = r.label.match(/20(\d\d)/g); const mo = r.label.match(/^(\w{3}) \d{4} - (\w{3})/); return (r.partial || r.in_progress ? mo[1] + '–' + mo[2] + ' ' + a[0] : a[0] + '–' + a[1]) + (r.in_progress ? ' (so far)' : r.partial ? '*' : r.forecast ? ' (f)' : ''); }) : R.map(r => r.label.replace(/(\w{3}) 20(\d\d)/g, '$1 $2').replace(' - ', ' \u2013<br>') + (r.in_progress ? '<br>(so far)' : r.partial ? '<br>(partial year)' : r.forecast ? '<br>(forecast)' : ''));
       const cum = R.map(r => (run += r.savings));
       const yr = v => (NARROW ? '$' + (v / 1000).toFixed(1) + 'k' : money0(v));
-      const light = r => r.partial || r.forecast;
+      const light = r => r.partial || r.forecast || r.in_progress;
       Plotly.react('ch-lifetime', [
         { type: 'bar', name: 'Savings that year', x, y: R.map(r => r.savings), text: R.map(r => (light(r) ? '~' : '') + yr(r.savings)), textposition: 'outside', cliponaxis: false,
           textfont: { size: NARROW ? 11 : 15, color: '#1e8449' }, showlegend: false,
-          marker: { color: R.map(r => r.forecast ? 'rgba(30,132,73,.12)' : r.partial ? '#a9dfbf' : '#1e8449'), line: { color: '#1e8449', width: 2 }, pattern: { shape: R.map(r => r.forecast ? '/' : ''), fgcolor: '#1e8449' } },
+          marker: { color: R.map(r => r.forecast ? 'rgba(30,132,73,.12)' : (r.partial || r.in_progress) ? '#a9dfbf' : '#1e8449'), line: { color: '#1e8449', width: 2 }, pattern: { shape: R.map(r => r.forecast ? '/' : ''), fgcolor: '#1e8449' } },
           customdata: R.map((r, i) => [money0(r.savings), money0(cum[i]), money0(r.without_solar), money0(r.actual_net), r.forecast ? 'Running total incl. forecast' : 'Running total']),
           hovertemplate: '<b>%{x}</b><br>Savings that year: %{customdata[0]}<br>%{customdata[4]}: %{customdata[1]}<br>' +
             '(without solar + Powerwall %{customdata[2]}, actual net %{customdata[3]})<extra></extra>' }],
@@ -203,16 +203,17 @@ const NARROW = window.innerWidth < 600;   // phones: shorter labels, fewer on-ba
           annotations: R.map((r, i) => ({ x: x[i], y: r.savings / 2, showarrow: false, font: { size: NARROW ? 10 : 13, color: light(r) ? '#1d2a3a' : '#fff' },
             text: NARROW ? yr(cum[i]) : (r.forecast ? 'with forecast' : 'running total') + '<br><b>' + money0(cum[i]) + '</b>' })),
           margin: NARROW ? { l: 50, r: 10, t: 20, b: 90 } : { l: 70, r: 20, t: 20, b: 80 } }), cfg);
-      $('ls-head').innerHTML = '<b>Lifetime savings: ~' + money0(L.total_savings) + ' since ' + L.since + '</b> (' + L.first.slice(0, 8) + ' through ' + L.last.slice(-8) + '); ' +
-        'with next year\'s forecast: ~' + money0(L.with_forecast) + '.';
+      const through = L.through || L.last.slice(-8);
+      $('ls-head').innerHTML = '<b>Lifetime savings: ~' + money0(L.total_savings) + ' since ' + L.since + '</b> (' + L.first.slice(0, 8) + ' through ' + through + '); ' +
+        'with the rest of this year\'s forecast: ~' + money0(L.with_forecast) + '.';
       $('ls-legend').innerHTML = 'Savings each PG&amp;E true-up year = what the same electricity would have cost without solar + Powerwall (E-TOU-D at that year\'s rates, table below) minus what was actually paid, net. ' +
-        'Light bars = partial years before the first full PG&amp;E true-up year (the system started operating Sep 3, ' + L.since + '; their actual cost is pro-rated from the first full year). Hatched = forecast, not in the total. The number inside each bar is the running total' + (NARROW ? ' (hover for details).' : '.') + '';
+        'Light bars = partial years before the first full PG&amp;E true-up year (the system started operating Sep 3, ' + L.since + '; their actual cost is pro-rated from the first full year), and this year so far (this year\'s forecast spread evenly by day, the same figure as in the payback chart), which is included in the total. Hatched = the rest of the year, not in the total. The number inside each bar is the running total' + (NARROW ? ' (hover for details).' : '.') + '';
     }
     if (TC.lifetime && TC.lifetime.rows) {
       const L = TC.lifetime, rt = TC.rate_history || [], c = v => (100 * v).toFixed(0) + '\u00a2';
       $('ns-life').innerHTML = '<tr><th>True-up year</th><th>Without solar</th><th>Actual net</th><th>Savings</th></tr>' +
-        L.rows.map(r => '<tr><td>' + r.label + (r.forecast ? ' (forecast)' : r.partial ? ' (partial)' : '') + '</td><td>' + money0(r.without_solar) + '</td><td>' + money0(r.actual_net) + '</td><td><b>' + money0(r.savings) + '</b></td></tr>').join('') +
-        '<tr><td><b>Total since ' + L.since + '</b> (' + L.first.slice(0, 8) + ' &ndash; ' + L.last.slice(-8) + ')</td><td></td><td></td><td><b>' + money0(L.total_savings) + '</b></td></tr>' +
+        L.rows.map(r => '<tr><td>' + r.label + (r.in_progress ? ' (so far)' : r.forecast ? ' (forecast)' : r.partial ? ' (partial)' : '') + '</td><td>' + money0(r.without_solar) + '</td><td>' + money0(r.actual_net) + '</td><td><b>' + money0(r.savings) + '</b></td></tr>').join('') +
+        '<tr><td><b>Total since ' + L.since + '</b> (' + L.first.slice(0, 8) + ' &ndash; ' + (L.through || L.last.slice(-8)) + ')</td><td></td><td></td><td><b>' + money0(L.total_savings) + '</b></td></tr>' +
         '<tr><th>Rates by year</th><th colspan="3">all-in E-TOU-D $/kWh: summer peak / off &middot; winter peak / off</th></tr>' +
         rt.map(r => '<tr><td>' + r.year + (r.forecast ? ' (forecast)' : '') + '</td><td colspan="3">' + c(r.summer_peak) + ' / ' + c(r.summer_off) + ' &middot; ' + c(r.winter_peak) + ' / ' + c(r.winter_off) + '</td></tr>').join('');
     }
