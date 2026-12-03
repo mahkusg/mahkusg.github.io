@@ -90,7 +90,7 @@
    "9": 1374,
    "10": 886,
    "11": 523,
-   "12": 18
+   "12": 36
   }
  },
  "annual": {
@@ -99,7 +99,7 @@
   "2023": 17060,
   "2024": 16390,
   "2025": 16070,
-  "2026": 15742
+  "2026": 15760
  },
  "calendar": [
   {
@@ -236,23 +236,25 @@
   },
   {
    "month": "2026-12",
-   "status": "actual",
-   "likely": 18,
-   "low": 18,
-   "high": 18,
-   "avg": null,
-   "median": null,
-   "min": null,
-   "max": null,
-   "fraction": null
+   "status": "partial",
+   "likely": 343,
+   "low": 284,
+   "high": 420,
+   "avg": 412,
+   "median": 445,
+   "min": 280,
+   "max": 480,
+   "fraction": null,
+   "actual_kwh": 36,
+   "actual_days": 2
   }
  ],
  "next12": [
   {
    "month": "2027-01",
    "status": "forecast",
-   "likely": 470,
-   "low": 470,
+   "likely": 525,
+   "low": 474,
    "high": 621,
    "avg": 628,
    "median": 620,
@@ -263,7 +265,7 @@
   {
    "month": "2027-02",
    "status": "forecast",
-   "likely": 642,
+   "likely": 717,
    "low": 561,
    "high": 869,
    "avg": 878,
@@ -359,7 +361,7 @@
   {
    "month": "2027-10",
    "status": "forecast",
-   "likely": 798,
+   "likely": 891,
    "low": 749,
    "high": 1074,
    "avg": 1085,
@@ -371,7 +373,7 @@
   {
    "month": "2027-11",
    "status": "forecast",
-   "likely": 451,
+   "likely": 504,
    "low": 379,
    "high": 634,
    "avg": 640,
@@ -383,7 +385,7 @@
   {
    "month": "2027-12",
    "status": "forecast",
-   "likely": 292,
+   "likely": 326,
    "low": 168,
    "high": 408,
    "avg": 412,
@@ -554,13 +556,13 @@
  "pge_year_label": "Oct 27 2025 - Oct 26 2026",
  "totals": {
   "calendar": {
-   "likely": 15742,
-   "low": 15742,
-   "high": 15742
+   "likely": 16067,
+   "low": 16008,
+   "high": 16144
   },
   "next12": {
-   "likely": 15663,
-   "low": 14630,
+   "likely": 15971,
+   "low": 14634,
    "high": 16823
   },
   "pge_year": {
@@ -569,9 +571,9 @@
    "high": 15965
   }
  },
- "ratio_low_sun": 0.778,
+ "ratio_low_sun": 0.868,
  "ratio_high_sun": 0.989,
  "degradation": 0.005,
- "ytd_kwh": 15742,
- "ytd_through": "2026-12-31"
+ "ytd_kwh": 15760,
+ "ytd_through": "2026-12-02"
 }

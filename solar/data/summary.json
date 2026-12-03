@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02 07:41",
+ "generated": "2026-12-03 07:41",
  "cards": {
   "pge": {
    "close": "final: true-up statement Nov 2, 2026",
@@ -11,17 +11,17 @@
   },
   "vce": {
    "close": "Feb 25, 2027",
-   "val": -66.81576556140995,
-   "text": "about $67 credited to the owner",
-   "small": "As a bill credit. Likely range: $80 credited to $54 credited."
+   "val": -39.04750687890639,
+   "text": "about $39 credited to the owner",
+   "small": "As a bill credit. Likely range: $60 credited to $18 credited."
   },
   "nxt": {
    "pge_label": "Oct 2026 &ndash; Oct 2027",
-   "pge": "about $40 owed",
-   "pge_rng": "range $28 owed to $225 owed",
+   "pge": "about $49 owed",
+   "pge_rng": "range $35 owed to $468 owed",
    "vce_label": "Feb 2027 &ndash; Feb 2028",
-   "vce": "about $39 credited to the owner",
-   "vce_rng": "range $144 credited to $143 owed",
+   "vce": "about $29 credited to the owner",
+   "vce_rng": "range $127 credited to $152 owed",
    "bsc": "$24"
   }
  },
@@ -35,8 +35,8 @@
  "why_vce": [
   "Valley Clean Energy (VCE) is the local public agency that supplies this home's electricity. PG&amp;E still delivers it and sends the bill. VCE's side runs on its own year, March through February.",
   "Summer solar builds up VCE credit, and that credit pays for winter use as it comes up, so nothing is owed to VCE <b>month to month</b>.",
-  "In February VCE pays for the extra kWh the home sent to the grid over the year: <b>1,713 kWh &times; 3.9&cent;</b> (wholesale price about 2.9&cent; plus VCE's 1&cent; bonus) = <b>$67</b>, as a <b>bill credit</b>.",
-  "The remaining dollar credit (about $147) is not paid out. The payout counts kWh, not dollars.",
+  "In February VCE pays for the extra kWh the home sent to the grid over the year: <b>1,001 kWh &times; 3.9&cent;</b> (wholesale price about 2.9&cent; plus VCE's 1&cent; bonus) = <b>$39</b>, as a <b>bill credit</b>.",
+  "The remaining dollar credit (about $91) is not paid out. The payout counts kWh, not dollars.",
   "The range depends on how much grid power the home uses this winter (EV charging adds to it)."
  ],
  "leftover": [
