@@ -1,37 +1,37 @@
 {
  "surplus_kwh": 1007,
  "credit": 91.91,
- "payout": 39.26,
+ "payout": 39.25,
  "cash_rate": 0.039,
  "rates": {
   "peak": 0.1103,
   "off": 0.077
  },
- "winter_kwh": 1526,
+ "winter_kwh": 1549,
  "mi_per_kwh": 2.5,
- "to_date": 98.79,
+ "to_date": 99.68,
  "last_actual": "2026-11",
  "peak": {
   "kwh": 878,
-  "low": 701,
-  "high": 1038,
+  "low": 697,
+  "high": 1040,
   "credit_covers": 833,
-  "total": 2405,
-  "total_low": 1922,
-  "total_high": 2869,
-  "left": 2300,
-  "per_day": 26.4
+  "total": 2428,
+  "total_low": 1936,
+  "total_high": 2899,
+  "left": 2322,
+  "per_day": 26.7
  },
  "off": {
-  "kwh": 1007,
-  "low": 701,
-  "high": 1312,
+  "kwh": 1006,
+  "low": 697,
+  "high": 1316,
   "credit_covers": 1194,
-  "total": 2533,
-  "total_low": 1922,
-  "total_high": 3143,
-  "left": 2428,
-  "per_day": 27.9
+  "total": 2556,
+  "total_low": 1936,
+  "total_high": 3175,
+  "left": 2450,
+  "per_day": 28.2
  },
  "payout_gone_kwh": 1007,
  "used_kwh": 106,
@@ -39,6 +39,6 @@
  "days_left": 87,
  "through": "2026-12-03",
  "end": "2027-02-28",
- "normal_left": 1421,
- "normal_per_day": 16.3
+ "normal_left": 1444,
+ "normal_per_day": 16.6
 }

@@ -68,16 +68,24 @@
  },
  "next": {
   "label": "Oct 27, 2026 - Oct 26, 2027",
-  "net": -223.62,
-  "net_low": -257.9,
-  "net_high": 212.61,
-  "headline": "this home came out $224 ahead (net -$224)",
-  "bills_through": null,
+  "net": -238.71,
+  "net_low": -273.0,
+  "net_high": 197.51,
+  "headline": "this home came out $239 ahead (net -$239)",
+  "bills_through": "2026-11-23",
   "components": [
    {
-    "name": "PG&E monthly bills (Base Services Charge)",
-    "short": "Monthly bills\nBase Services",
-    "amount": 305.49,
+    "name": "PG&E monthly bills (1 paid)",
+    "short": "Monthly bills\n1 paid",
+    "amount": 23.01,
+    "actual": true,
+    "low": null,
+    "high": null
+   },
+   {
+    "name": "PG&E monthly bills (still to come)",
+    "short": "Monthly bills\nstill to come",
+    "amount": 267.39,
     "actual": false,
     "low": null,
     "high": null
@@ -116,7 +124,7 @@
    }
   ],
   "without_solar": 5499.98,
-  "savings": 5723.59,
+  "savings": 5738.69,
   "ws_rates": {
    "winter_peak": 0.3965,
    "winter_off": 0.3578,
@@ -226,8 +234,8 @@
    {
     "label": "Oct 2026 - Dec 2026",
     "without_solar": 587.67,
-    "actual_net": -23.89,
-    "savings": 611.56,
+    "actual_net": -25.51,
+    "savings": 613.18,
     "kwh": 1516,
     "rates": {
      "winter_peak": 0.3965,
@@ -242,8 +250,8 @@
    {
     "label": "Dec 2026 - Oct 2027",
     "without_solar": 4912.31,
-    "actual_net": -199.72,
-    "savings": 5112.03,
+    "actual_net": -213.21,
+    "savings": 5125.52,
     "kwh": 12676,
     "rates": {
      "winter_peak": 0.3965,
@@ -256,7 +264,7 @@
     "in_progress": false
    }
   ],
-  "total_savings": 32090.87,
+  "total_savings": 32092.48,
   "years": 7,
   "full_years": 4,
   "total_full_years": 26036.85,
@@ -264,7 +272,7 @@
   "first": "Sep 2021 - Dec 2021",
   "last": "Oct 2026 - Dec 2026",
   "through": "Dec 4, 2026",
-  "with_forecast": 37202.9,
+  "with_forecast": 37218.0,
   "forecast_label": "Dec 2026 - Oct 2027"
  },
  "rate_history": [
