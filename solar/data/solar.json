@@ -90,7 +90,7 @@
    "9": 1374,
    "10": 886,
    "11": 523,
-   "12": 152
+   "12": 158
   }
  },
  "annual": {
@@ -99,7 +99,7 @@
   "2023": 17060,
   "2024": 16390,
   "2025": 16070,
-  "2026": 15876
+  "2026": 15882
  },
  "calendar": [
   {
@@ -237,16 +237,16 @@
   {
    "month": "2026-12",
    "status": "partial",
-   "likely": 385,
-   "low": 340,
-   "high": 444,
+   "likely": 380,
+   "low": 338,
+   "high": 436,
    "avg": 412,
    "median": 445,
    "min": 280,
    "max": 480,
    "fraction": null,
-   "actual_kwh": 152,
-   "actual_days": 9
+   "actual_kwh": 158,
+   "actual_days": 10
   }
  ],
  "next12": [
@@ -556,9 +556,9 @@
  "pge_year_label": "Oct 27 2025 - Oct 26 2026",
  "totals": {
   "calendar": {
-   "likely": 16109,
-   "low": 16065,
-   "high": 16168
+   "likely": 16104,
+   "low": 16062,
+   "high": 16160
   },
   "next12": {
    "likely": 15971,
@@ -574,6 +574,6 @@
  "ratio_low_sun": 0.868,
  "ratio_high_sun": 0.989,
  "degradation": 0.005,
- "ytd_kwh": 15876,
- "ytd_through": "2026-12-09"
+ "ytd_kwh": 15882,
+ "ytd_through": "2026-12-10"
 }
