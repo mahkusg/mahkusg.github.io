@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11 07:42",
+ "generated": "2026-12-12 07:48",
  "cards": {
   "pge": {
    "close": "final: true-up statement Nov 2, 2026",
@@ -11,14 +11,14 @@
   },
   "vce": {
    "close": "Feb 25, 2027",
-   "val": -40.54370747611935,
+   "val": -40.92566324861026,
    "text": "about $41 credited to the owner",
    "small": "As a bill credit. Likely range: $59 credited to $22 credited."
   },
   "nxt": {
    "pge_label": "Oct 2026 &ndash; Oct 2027",
    "pge": "about $49 owed",
-   "pge_rng": "range $36 owed to $444 owed",
+   "pge_rng": "range $36 owed to $439 owed",
    "vce_label": "Feb 2027 &ndash; Feb 2028",
    "vce": "about $29 credited to the owner",
    "vce_rng": "range $127 credited to $152 owed",
@@ -35,8 +35,8 @@
  "why_vce": [
   "Valley Clean Energy (VCE) is the local public agency that supplies this home's electricity. PG&amp;E still delivers it and sends the bill. VCE's side runs on its own year, March through February.",
   "Summer solar builds up VCE credit, and that credit pays for winter use as it comes up, so nothing is owed to VCE <b>month to month</b>.",
-  "In February VCE pays for the extra kWh the home sent to the grid over the year: <b>1,040 kWh &times; 3.9&cent;</b> (wholesale price about 2.9&cent; plus VCE's 1&cent; bonus) = <b>$41</b>, as a <b>bill credit</b>.",
-  "The remaining dollar credit (about $94) is not paid out. The payout counts kWh, not dollars.",
+  "In February VCE pays for the extra kWh the home sent to the grid over the year: <b>1,049 kWh &times; 3.9&cent;</b> (wholesale price about 2.9&cent; plus VCE's 1&cent; bonus) = <b>$41</b>, as a <b>bill credit</b>.",
+  "The remaining dollar credit (about $95) is not paid out. The payout counts kWh, not dollars.",
   "The range depends on how much grid power the home uses this winter (EV charging adds to it)."
  ],
  "leftover": [
