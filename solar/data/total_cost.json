@@ -68,10 +68,10 @@
  },
  "next": {
   "label": "Oct 27, 2026 - Oct 26, 2027",
-  "net": -242.15,
-  "net_low": -271.24,
-  "net_high": 137.46,
-  "headline": "this home came out $242 ahead (net -$242)",
+  "net": -241.0,
+  "net_low": -269.74,
+  "net_high": 142.11,
+  "headline": "this home came out $241 ahead (net -$241)",
   "bills_through": "2026-11-23",
   "components": [
    {
@@ -93,10 +93,10 @@
    {
     "name": "PG&E true-up (~Oct 26, 2027)",
     "short": "PG&E true-up\n~Oct 26, 2027",
-    "amount": 49.35,
+    "amount": 49.64,
     "actual": false,
-    "low": 36.81,
-    "high": 412.4
+    "low": 37.18,
+    "high": 416.45
    },
    {
     "name": "Climate credits (electric, expected)",
@@ -109,10 +109,10 @@
    {
     "name": "VCE annual payout (~Feb 2027)",
     "short": "VCE payout\n~Feb 2027",
-    "amount": -43.11,
+    "amount": -42.25,
     "actual": false,
-    "low": -59.67,
-    "high": -26.56
+    "low": -58.54,
+    "high": -25.96
    },
    {
     "name": "VPP payout (like 2026 season, ~Mar 2027)",
@@ -123,15 +123,15 @@
     "high": null
    }
   ],
-  "without_solar": 5485.4,
-  "savings": 5727.55,
+  "without_solar": 5494.03,
+  "savings": 5735.02,
   "ws_rates": {
    "winter_peak": 0.3966,
    "winter_off": 0.3578,
    "summer_peak": 0.5025,
    "summer_off": 0.363
   },
-  "ws_kwh": 14151
+  "ws_kwh": 14176
  },
  "lifetime": {
   "rows": [
@@ -233,10 +233,10 @@
    },
    {
     "label": "Oct 2026 - Dec 2026",
-    "without_solar": 811.54,
-    "actual_net": -35.82,
-    "savings": 847.36,
-    "kwh": 2094,
+    "without_solar": 827.87,
+    "actual_net": -36.31,
+    "savings": 864.18,
+    "kwh": 2136,
     "rates": {
      "winter_peak": 0.3966,
      "winter_off": 0.3578,
@@ -249,10 +249,10 @@
    },
    {
     "label": "Dec 2026 - Oct 2027",
-    "without_solar": 4673.86,
-    "actual_net": -206.32,
-    "savings": 4880.18,
-    "kwh": 12057,
+    "without_solar": 4666.16,
+    "actual_net": -204.68,
+    "savings": 4870.84,
+    "kwh": 12040,
     "rates": {
      "winter_peak": 0.3966,
      "winter_off": 0.3578,
@@ -264,15 +264,15 @@
     "in_progress": false
    }
   ],
-  "total_savings": 32326.67,
+  "total_savings": 32343.49,
   "years": 7,
   "full_years": 4,
   "total_full_years": 26036.85,
   "since": 2021,
   "first": "Sep 2021 - Dec 2021",
   "last": "Oct 2026 - Dec 2026",
-  "through": "Dec 19, 2026",
-  "with_forecast": 37206.85,
+  "through": "Dec 20, 2026",
+  "with_forecast": 37214.33,
   "forecast_label": "Dec 2026 - Oct 2027"
  },
  "rate_history": [
