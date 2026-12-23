@@ -6,463 +6,463 @@
  "math": "$53,124.05 - 26% federal tax credit ($13,812.25) = $39,311.80",
  "install": "2021-09-03",
  "install_label": "Aug 2021",
- "today": "2026-12-22",
- "recovered_to_date": 32375.98,
+ "today": "2026-12-23",
+ "recovered_to_date": 32391.13,
  "recovered_pct": 82.4,
- "remaining": 6935.82,
- "payback_date": "2028-03-03",
+ "remaining": 6920.67,
+ "payback_date": "2028-03-04",
  "payback_label": "Mar 2028",
  "payback_years": 6.5,
- "annual_savings_forward": 5741.88,
+ "annual_savings_forward": 5738.24,
  "life25": {
   "start": "2021-09-03",
   "end": "2046-09-02",
   "nem2_end": "2041-09-03",
   "discount_rate": 0.03,
   "inputs": {
-   "b": 5502.2944,
+   "b": 5497.8692,
    "fixed": 305.4939,
-   "nbc": 50.104,
+   "nbc": 50.0208,
    "climate": -72.36,
-   "vce": 41.3105,
+   "vce": 42.0075,
    "vpp": 466.4169,
-   "surplus": 1059.2427,
+   "surplus": 1077.1161,
    "cash_rate": 0.039,
    "solar": 15971.3208,
-   "imp": 4266.187,
-   "exp": 5027.5672,
+   "imp": 4259.3856,
+   "exp": 5038.6391,
    "retail": 0.3711
   },
   "history_through": "2026-10-26",
   "cases": {
    "low": {
-    "grid_only": 162483.68,
-    "with_solar": 13718.41,
+    "grid_only": 162377.04,
+    "with_solar": 13650.49,
     "system_net_cost": 39311.8,
-    "net_savings": 109453.46,
-    "present_value": 67809.86,
+    "net_savings": 109414.74,
+    "present_value": 67781.53,
     "esc": 0.02,
     "assumptions": "2%/yr rates, 0.7%/yr panel wear, VPP ends after 2030, 3c exports after NEM 2",
     "years": [
      {
       "start": "2027-10-27",
       "end": "2028-10-26",
-      "grid_only": 5627.72,
-      "with_solar": -213.6,
+      "grid_only": 5623.19,
+      "with_solar": -214.38,
       "nem2_share": 1.0
      },
      {
       "start": "2028-10-27",
       "end": "2029-10-26",
-      "grid_only": 5724.59,
-      "with_solar": -201.43,
+      "grid_only": 5719.98,
+      "with_solar": -202.22,
       "nem2_share": 1.0
      },
      {
       "start": "2029-10-27",
       "end": "2030-10-26",
-      "grid_only": 5839.08,
-      "with_solar": -189.73,
+      "grid_only": 5834.38,
+      "with_solar": -190.52,
       "nem2_share": 1.0
      },
      {
       "start": "2030-10-27",
       "end": "2031-10-26",
-      "grid_only": 5955.86,
-      "with_solar": -177.92,
+      "grid_only": 5951.07,
+      "with_solar": -178.71,
       "nem2_share": 1.0
      },
      {
       "start": "2031-10-27",
       "end": "2032-10-26",
-      "grid_only": 6091.62,
-      "with_solar": 301.26,
+      "grid_only": 6086.72,
+      "with_solar": 300.47,
       "nem2_share": 1.0
      },
      {
       "start": "2032-10-27",
       "end": "2033-10-26",
-      "grid_only": 6196.48,
-      "with_solar": 312.5,
+      "grid_only": 6191.49,
+      "with_solar": 311.71,
       "nem2_share": 1.0
      },
      {
       "start": "2033-10-27",
       "end": "2034-10-26",
-      "grid_only": 6320.41,
-      "with_solar": 324.69,
+      "grid_only": 6315.32,
+      "with_solar": 323.89,
       "nem2_share": 1.0
      },
      {
       "start": "2034-10-27",
       "end": "2035-10-26",
-      "grid_only": 6446.81,
-      "with_solar": 337.01,
+      "grid_only": 6441.63,
+      "with_solar": 336.21,
       "nem2_share": 1.0
      },
      {
       "start": "2035-10-27",
       "end": "2036-10-26",
-      "grid_only": 6593.77,
-      "with_solar": 350.42,
+      "grid_only": 6588.46,
+      "with_solar": 349.62,
       "nem2_share": 1.0
      },
      {
       "start": "2036-10-27",
       "end": "2037-10-26",
-      "grid_only": 6707.27,
-      "with_solar": 372.05,
+      "grid_only": 6701.87,
+      "with_solar": 363.86,
       "nem2_share": 1.0
      },
      {
       "start": "2037-10-27",
       "end": "2038-10-26",
-      "grid_only": 6841.41,
-      "with_solar": 429.02,
+      "grid_only": 6835.91,
+      "with_solar": 420.68,
       "nem2_share": 1.0
      },
      {
       "start": "2038-10-27",
       "end": "2039-10-26",
-      "grid_only": 6978.24,
-      "with_solar": 487.75,
+      "grid_only": 6972.63,
+      "with_solar": 479.24,
       "nem2_share": 1.0
      },
      {
       "start": "2039-10-27",
       "end": "2040-10-26",
-      "grid_only": 7137.31,
-      "with_solar": 549.79,
+      "grid_only": 7131.57,
+      "with_solar": 541.08,
       "nem2_share": 1.0
      },
      {
       "start": "2040-10-27",
       "end": "2041-10-26",
-      "grid_only": 7260.16,
-      "with_solar": 862.61,
+      "grid_only": 7254.32,
+      "with_solar": 854.55,
       "nem2_share": 0.85
      },
      {
       "start": "2041-10-27",
       "end": "2042-10-26",
-      "grid_only": 7405.36,
-      "with_solar": 2366.55,
+      "grid_only": 7399.41,
+      "with_solar": 2362.93,
       "nem2_share": 0.0
      },
      {
       "start": "2042-10-27",
       "end": "2043-10-26",
-      "grid_only": 7553.47,
-      "with_solar": 2420.4,
+      "grid_only": 7547.4,
+      "with_solar": 2416.71,
       "nem2_share": 0.0
      },
      {
       "start": "2043-10-27",
       "end": "2044-10-26",
-      "grid_only": 7725.65,
-      "with_solar": 2482.04,
+      "grid_only": 7719.44,
+      "with_solar": 2478.27,
       "nem2_share": 0.0
      },
      {
       "start": "2044-10-27",
       "end": "2045-10-26",
-      "grid_only": 7858.63,
-      "with_solar": 2531.12,
+      "grid_only": 7852.31,
+      "with_solar": 2527.3,
       "nem2_share": 0.0
      },
      {
       "start": "2045-10-27",
       "end": "2046-09-02",
-      "grid_only": 6829.9,
-      "with_solar": 2205.14,
+      "grid_only": 6824.41,
+      "with_solar": 2201.82,
       "nem2_share": 0.0
      }
     ]
    },
    "base": {
-    "grid_only": 184030.48,
-    "with_solar": 10140.07,
+    "grid_only": 183906.51,
+    "with_solar": 10094.94,
     "system_net_cost": 39311.8,
-    "net_savings": 134578.6,
-    "present_value": 82788.85,
+    "net_savings": 134499.77,
+    "present_value": 82735.9,
     "esc": 0.035,
     "assumptions": "3.5%/yr rates, 0.5%/yr panel wear, VPP continues, 5c exports after NEM 2",
     "years": [
      {
       "start": "2027-10-27",
       "end": "2028-10-26",
-      "grid_only": 5710.48,
-      "with_solar": -209.5,
+      "grid_only": 5705.88,
+      "with_solar": -210.29,
       "nem2_share": 1.0
      },
      {
       "start": "2028-10-27",
       "end": "2029-10-26",
-      "grid_only": 5894.2,
-      "with_solar": -192.95,
+      "grid_only": 5889.45,
+      "with_solar": -193.73,
       "nem2_share": 1.0
      },
      {
       "start": "2029-10-27",
       "end": "2030-10-26",
-      "grid_only": 6100.49,
-      "with_solar": -176.53,
+      "grid_only": 6095.59,
+      "with_solar": -177.32,
       "nem2_share": 1.0
      },
      {
       "start": "2030-10-27",
       "end": "2031-10-26",
-      "grid_only": 6314.01,
-      "with_solar": -159.67,
+      "grid_only": 6308.93,
+      "with_solar": -160.46,
       "nem2_share": 1.0
      },
      {
       "start": "2031-10-27",
       "end": "2032-10-26",
-      "grid_only": 6552.9,
-      "with_solar": -142.72,
+      "grid_only": 6547.63,
+      "with_solar": -143.52,
       "nem2_share": 1.0
      },
      {
       "start": "2032-10-27",
       "end": "2033-10-26",
-      "grid_only": 6763.72,
-      "with_solar": -124.51,
+      "grid_only": 6758.29,
+      "with_solar": -125.31,
       "nem2_share": 1.0
      },
      {
       "start": "2033-10-27",
       "end": "2034-10-26",
-      "grid_only": 7000.46,
-      "with_solar": -106.19,
+      "grid_only": 6994.82,
+      "with_solar": -106.99,
       "nem2_share": 1.0
      },
      {
       "start": "2034-10-27",
       "end": "2035-10-26",
-      "grid_only": 7245.47,
-      "with_solar": -87.35,
+      "grid_only": 7239.64,
+      "with_solar": -88.16,
       "nem2_share": 1.0
      },
      {
       "start": "2035-10-27",
       "end": "2036-10-26",
-      "grid_only": 7519.61,
-      "with_solar": -68.15,
+      "grid_only": 7513.56,
+      "with_solar": -68.97,
       "nem2_share": 1.0
      },
      {
       "start": "2036-10-27",
       "end": "2037-10-26",
-      "grid_only": 7761.53,
-      "with_solar": -48.03,
+      "grid_only": 7755.29,
+      "with_solar": -48.84,
       "nem2_share": 1.0
      },
      {
       "start": "2037-10-27",
       "end": "2038-10-26",
-      "grid_only": 8033.18,
-      "with_solar": -27.51,
+      "grid_only": 8026.72,
+      "with_solar": -28.33,
       "nem2_share": 1.0
      },
      {
       "start": "2038-10-27",
       "end": "2039-10-26",
-      "grid_only": 8314.34,
-      "with_solar": -6.39,
+      "grid_only": 8307.66,
+      "with_solar": -7.22,
       "nem2_share": 1.0
      },
      {
       "start": "2039-10-27",
       "end": "2040-10-26",
-      "grid_only": 8628.92,
-      "with_solar": 15.39,
+      "grid_only": 8621.98,
+      "with_solar": 14.56,
       "nem2_share": 1.0
      },
      {
       "start": "2040-10-27",
       "end": "2041-10-26",
-      "grid_only": 8906.53,
-      "with_solar": 386.61,
+      "grid_only": 8899.37,
+      "with_solar": 376.68,
       "nem2_share": 0.85
      },
      {
       "start": "2041-10-27",
       "end": "2042-10-26",
-      "grid_only": 9218.26,
-      "with_solar": 2431.76,
+      "grid_only": 9210.85,
+      "with_solar": 2427.11,
       "nem2_share": 0.0
      },
      {
       "start": "2042-10-27",
       "end": "2043-10-26",
-      "grid_only": 9540.9,
-      "with_solar": 2546.21,
+      "grid_only": 9533.23,
+      "with_solar": 2541.42,
       "nem2_share": 0.0
      },
      {
       "start": "2043-10-27",
       "end": "2044-10-26",
-      "grid_only": 9901.89,
-      "with_solar": 2671.81,
+      "grid_only": 9893.92,
+      "with_solar": 2666.86,
       "nem2_share": 0.0
      },
      {
       "start": "2044-10-27",
       "end": "2045-10-26",
-      "grid_only": 10220.45,
-      "with_solar": 2786.81,
+      "grid_only": 10212.23,
+      "with_solar": 2781.72,
       "nem2_share": 0.0
      },
      {
       "start": "2045-10-27",
       "end": "2046-09-02",
-      "grid_only": 9013.18,
-      "with_solar": 2482.24,
+      "grid_only": 9005.93,
+      "with_solar": 2477.76,
       "nem2_share": 0.0
      }
     ]
    },
    "high": {
-    "grid_only": 207051.86,
-    "with_solar": 14454.31,
+    "grid_only": 206909.37,
+    "with_solar": 14411.1,
     "system_net_cost": 39311.8,
-    "net_savings": 153285.74,
-    "present_value": 93765.12,
+    "net_savings": 153186.47,
+    "present_value": 93700.09,
     "esc": 0.0485,
     "assumptions": "historical rate trend, 0.4%/yr panel wear, VPP continues, 7c exports after NEM 2",
     "years": [
      {
       "start": "2027-10-27",
       "end": "2028-10-26",
-      "grid_only": 5784.86,
-      "with_solar": -205.32,
+      "grid_only": 5780.21,
+      "with_solar": -206.11,
       "nem2_share": 1.0
      },
      {
       "start": "2028-10-27",
       "end": "2029-10-26",
-      "grid_only": 6048.75,
-      "with_solar": -184.2,
+      "grid_only": 6043.88,
+      "with_solar": -184.99,
       "nem2_share": 1.0
      },
      {
       "start": "2029-10-27",
       "end": "2030-10-26",
-      "grid_only": 6342.0,
-      "with_solar": -162.78,
+      "grid_only": 6336.9,
+      "with_solar": -163.57,
       "nem2_share": 1.0
      },
      {
       "start": "2030-10-27",
       "end": "2031-10-26",
-      "grid_only": 6649.47,
-      "with_solar": -140.44,
+      "grid_only": 6644.12,
+      "with_solar": -141.24,
       "nem2_share": 1.0
      },
      {
       "start": "2031-10-27",
       "end": "2032-10-26",
-      "grid_only": 6990.94,
-      "with_solar": -117.48,
+      "grid_only": 6985.32,
+      "with_solar": -118.28,
       "nem2_share": 1.0
      },
      {
       "start": "2032-10-27",
       "end": "2033-10-26",
-      "grid_only": 7309.85,
-      "with_solar": -92.87,
+      "grid_only": 7303.97,
+      "with_solar": -93.68,
       "nem2_share": 1.0
      },
      {
       "start": "2033-10-27",
       "end": "2034-10-26",
-      "grid_only": 7664.24,
-      "with_solar": -67.54,
+      "grid_only": 7658.08,
+      "with_solar": -68.35,
       "nem2_share": 1.0
      },
      {
       "start": "2034-10-27",
       "end": "2035-10-26",
-      "grid_only": 8035.81,
-      "with_solar": -41.1,
+      "grid_only": 8029.35,
+      "with_solar": -41.92,
       "nem2_share": 1.0
      },
      {
       "start": "2035-10-27",
       "end": "2036-10-26",
-      "grid_only": 8448.48,
-      "with_solar": -13.55,
+      "grid_only": 8441.69,
+      "with_solar": -14.37,
       "nem2_share": 1.0
      },
      {
       "start": "2036-10-27",
       "end": "2037-10-26",
-      "grid_only": 8833.88,
-      "with_solar": 15.29,
+      "grid_only": 8826.77,
+      "with_solar": 14.46,
       "nem2_share": 1.0
      },
      {
       "start": "2037-10-27",
       "end": "2038-10-26",
-      "grid_only": 9262.15,
-      "with_solar": 45.36,
+      "grid_only": 9254.71,
+      "with_solar": 44.53,
       "nem2_share": 1.0
      },
      {
       "start": "2038-10-27",
       "end": "2039-10-26",
-      "grid_only": 9711.2,
-      "with_solar": 76.77,
+      "grid_only": 9703.39,
+      "with_solar": 75.93,
       "nem2_share": 1.0
      },
      {
       "start": "2039-10-27",
       "end": "2040-10-26",
-      "grid_only": 10209.91,
-      "with_solar": 109.87,
+      "grid_only": 10201.7,
+      "with_solar": 109.02,
       "nem2_share": 1.0
      },
      {
       "start": "2040-10-27",
       "end": "2041-10-26",
-      "grid_only": 10675.65,
-      "with_solar": 541.93,
+      "grid_only": 10667.06,
+      "with_solar": 540.38,
       "nem2_share": 0.85
      },
      {
       "start": "2041-10-27",
       "end": "2042-10-26",
-      "grid_only": 11193.22,
-      "with_solar": 3016.49,
+      "grid_only": 11184.22,
+      "with_solar": 3010.74,
       "nem2_share": 0.0
      },
      {
       "start": "2042-10-27",
       "end": "2043-10-26",
-      "grid_only": 11735.88,
-      "with_solar": 3206.96,
+      "grid_only": 11726.44,
+      "with_solar": 3200.97,
       "nem2_share": 0.0
      },
      {
       "start": "2043-10-27",
       "end": "2044-10-26",
-      "grid_only": 12338.57,
-      "with_solar": 3415.78,
+      "grid_only": 12328.64,
+      "with_solar": 3409.52,
       "nem2_share": 0.0
      },
      {
       "start": "2044-10-27",
       "end": "2045-10-26",
-      "grid_only": 12901.41,
-      "with_solar": 3615.39,
+      "grid_only": 12891.04,
+      "with_solar": 3608.88,
       "nem2_share": 0.0
      },
      {
       "start": "2045-10-27",
       "end": "2046-09-02",
-      "grid_only": 11525.65,
-      "with_solar": 3266.98,
+      "grid_only": 11516.38,
+      "with_solar": 3261.2,
       "nem2_share": 0.0
      }
     ]
@@ -948,1815 +948,1815 @@
    },
    {
     "date": "2026-10-31",
-    "grid": 29963.02,
-    "solar": 37716.86,
-    "savings": -7753.84,
+    "grid": 29962.96,
+    "solar": 37716.85,
+    "savings": -7753.89,
     "projected": false
    },
    {
     "date": "2026-11-30",
-    "grid": 30415.26,
-    "solar": 37697.17,
-    "savings": -7281.9,
+    "grid": 30414.84,
+    "solar": 37697.09,
+    "savings": -7282.25,
     "projected": false
    },
    {
     "date": "2026-12-31",
-    "grid": 30882.58,
-    "solar": 37676.82,
-    "savings": -6794.24,
+    "grid": 30881.78,
+    "solar": 37676.68,
+    "savings": -6794.9,
     "projected": true
    },
    {
     "date": "2027-01-31",
-    "grid": 31349.9,
-    "solar": 37656.47,
-    "savings": -6306.57,
+    "grid": 31348.73,
+    "solar": 37656.26,
+    "savings": -6307.54,
     "projected": true
    },
    {
     "date": "2027-02-28",
-    "grid": 31772.0,
-    "solar": 37638.09,
-    "savings": -5866.1,
+    "grid": 31770.48,
+    "solar": 37637.82,
+    "savings": -5867.34,
     "projected": true
    },
    {
     "date": "2027-03-31",
-    "grid": 32239.31,
-    "solar": 37617.74,
-    "savings": -5378.43,
+    "grid": 32237.42,
+    "solar": 37617.41,
+    "savings": -5379.99,
     "projected": true
    },
    {
     "date": "2027-04-30",
-    "grid": 32691.56,
-    "solar": 37598.05,
-    "savings": -4906.49,
+    "grid": 32689.3,
+    "solar": 37597.65,
+    "savings": -4908.35,
     "projected": true
    },
    {
     "date": "2027-05-31",
-    "grid": 33158.87,
-    "solar": 37577.7,
-    "savings": -4418.83,
+    "grid": 33156.24,
+    "solar": 37577.24,
+    "savings": -4420.99,
     "projected": true
    },
    {
     "date": "2027-06-30",
-    "grid": 33611.12,
-    "solar": 37558.01,
-    "savings": -3946.89,
+    "grid": 33608.12,
+    "solar": 37557.48,
+    "savings": -3949.36,
     "projected": true
    },
    {
     "date": "2027-07-31",
-    "grid": 34078.44,
-    "solar": 37537.66,
-    "savings": -3459.23,
+    "grid": 34075.07,
+    "solar": 37537.07,
+    "savings": -3462.0,
     "projected": true
    },
    {
     "date": "2027-08-31",
-    "grid": 34545.75,
-    "solar": 37517.31,
-    "savings": -2971.56,
+    "grid": 34542.01,
+    "solar": 37516.65,
+    "savings": -2974.64,
     "projected": true
    },
    {
     "date": "2027-09-30",
-    "grid": 34998.0,
-    "solar": 37497.62,
-    "savings": -2499.62,
+    "grid": 34993.89,
+    "solar": 37496.9,
+    "savings": -2503.01,
     "projected": true
    },
    {
     "date": "2027-10-26",
-    "grid": 35389.94,
-    "solar": 37480.55,
-    "savings": -2090.61,
+    "grid": 35385.52,
+    "solar": 37479.77,
+    "savings": -2094.26,
     "projected": true
    },
    {
     "date": "2027-10-31",
-    "grid": 35467.95,
-    "solar": 37477.69,
-    "savings": -2009.74,
+    "grid": 35463.47,
+    "solar": 37476.9,
+    "savings": -2013.44,
     "projected": true
    },
    {
     "date": "2027-11-30",
-    "grid": 35936.03,
-    "solar": 37460.52,
-    "savings": -1524.49,
+    "grid": 35931.16,
+    "solar": 37459.66,
+    "savings": -1528.5,
     "projected": true
    },
    {
     "date": "2027-12-31",
-    "grid": 36419.7,
-    "solar": 37442.78,
-    "savings": -1023.08,
+    "grid": 36414.45,
+    "solar": 37441.85,
+    "savings": -1027.41,
     "projected": true
    },
    {
     "date": "2028-01-31",
-    "grid": 36903.38,
-    "solar": 37425.03,
-    "savings": -521.66,
+    "grid": 36897.73,
+    "solar": 37424.04,
+    "savings": -526.31,
     "projected": true
    },
    {
     "date": "2028-02-29",
-    "grid": 37355.85,
-    "solar": 37408.43,
-    "savings": -52.59,
+    "grid": 37349.84,
+    "solar": 37407.38,
+    "savings": -57.54,
     "projected": true
    },
    {
     "date": "2028-03-31",
-    "grid": 37839.52,
-    "solar": 37390.69,
-    "savings": 448.83,
+    "grid": 37833.12,
+    "solar": 37389.57,
+    "savings": 443.55,
     "projected": true
    },
    {
     "date": "2028-04-30",
-    "grid": 38307.59,
-    "solar": 37373.52,
-    "savings": 934.08,
+    "grid": 38300.82,
+    "solar": 37372.33,
+    "savings": 928.49,
     "projected": true
    },
    {
     "date": "2028-05-31",
-    "grid": 38791.27,
-    "solar": 37355.77,
-    "savings": 1435.5,
+    "grid": 38784.1,
+    "solar": 37354.52,
+    "savings": 1429.58,
     "projected": true
    },
    {
     "date": "2028-06-30",
-    "grid": 39259.34,
-    "solar": 37338.6,
-    "savings": 1920.74,
+    "grid": 39251.8,
+    "solar": 37337.28,
+    "savings": 1914.51,
     "projected": true
    },
    {
     "date": "2028-07-31",
-    "grid": 39743.01,
-    "solar": 37320.85,
-    "savings": 2422.16,
+    "grid": 39735.08,
+    "solar": 37319.47,
+    "savings": 2415.61,
     "projected": true
    },
    {
     "date": "2028-08-31",
-    "grid": 40226.69,
-    "solar": 37303.11,
-    "savings": 2923.58,
+    "grid": 40218.37,
+    "solar": 37301.66,
+    "savings": 2916.71,
     "projected": true
    },
    {
     "date": "2028-09-30",
-    "grid": 40694.76,
-    "solar": 37285.94,
-    "savings": 3408.82,
+    "grid": 40686.06,
+    "solar": 37284.42,
+    "savings": 3401.64,
     "projected": true
    },
    {
     "date": "2028-10-26",
-    "grid": 41100.42,
-    "solar": 37271.05,
-    "savings": 3829.37,
+    "grid": 41091.4,
+    "solar": 37269.48,
+    "savings": 3821.91,
     "projected": true
    },
    {
     "date": "2028-10-31",
-    "grid": 41181.16,
-    "solar": 37268.41,
-    "savings": 3912.75,
+    "grid": 41172.07,
+    "solar": 37266.83,
+    "savings": 3905.24,
     "projected": true
    },
    {
     "date": "2028-11-30",
-    "grid": 41665.62,
-    "solar": 37252.55,
-    "savings": 4413.07,
+    "grid": 41656.14,
+    "solar": 37250.91,
+    "savings": 4405.23,
     "projected": true
    },
    {
     "date": "2028-12-31",
-    "grid": 42166.22,
-    "solar": 37236.17,
-    "savings": 4930.06,
+    "grid": 42156.34,
+    "solar": 37234.45,
+    "savings": 4921.88,
     "projected": true
    },
    {
     "date": "2029-01-31",
-    "grid": 42666.83,
-    "solar": 37219.78,
-    "savings": 5447.05,
+    "grid": 42656.54,
+    "solar": 37218.0,
+    "savings": 5438.54,
     "projected": true
    },
    {
     "date": "2029-02-28",
-    "grid": 43118.98,
-    "solar": 37204.98,
-    "savings": 5914.01,
+    "grid": 43108.33,
+    "solar": 37203.14,
+    "savings": 5905.19,
     "projected": true
    },
    {
     "date": "2029-03-31",
-    "grid": 43619.59,
-    "solar": 37188.59,
-    "savings": 6431.0,
+    "grid": 43608.53,
+    "solar": 37186.68,
+    "savings": 6421.85,
     "projected": true
    },
    {
     "date": "2029-04-30",
-    "grid": 44104.04,
-    "solar": 37172.73,
-    "savings": 6931.31,
+    "grid": 44092.6,
+    "solar": 37170.76,
+    "savings": 6921.83,
     "projected": true
    },
    {
     "date": "2029-05-31",
-    "grid": 44604.65,
-    "solar": 37156.34,
-    "savings": 7448.3,
+    "grid": 44592.8,
+    "solar": 37154.31,
+    "savings": 7438.49,
     "projected": true
    },
    {
     "date": "2029-06-30",
-    "grid": 45089.1,
-    "solar": 37140.48,
-    "savings": 7948.62,
+    "grid": 45076.86,
+    "solar": 37138.39,
+    "savings": 7938.48,
     "projected": true
    },
    {
     "date": "2029-07-31",
-    "grid": 45589.7,
-    "solar": 37124.1,
-    "savings": 8465.61,
+    "grid": 45577.06,
+    "solar": 37121.93,
+    "savings": 8455.13,
     "projected": true
    },
    {
     "date": "2029-08-31",
-    "grid": 46090.31,
-    "solar": 37107.71,
-    "savings": 8982.6,
+    "grid": 46077.26,
+    "solar": 37105.48,
+    "savings": 8971.78,
     "projected": true
    },
    {
     "date": "2029-09-30",
-    "grid": 46574.76,
-    "solar": 37091.85,
-    "savings": 9482.91,
+    "grid": 46561.32,
+    "solar": 37089.55,
+    "savings": 9471.77,
     "projected": true
    },
    {
     "date": "2029-10-26",
-    "grid": 46994.62,
-    "solar": 37078.1,
-    "savings": 9916.52,
+    "grid": 46980.85,
+    "solar": 37075.75,
+    "savings": 9905.09,
     "projected": true
    },
    {
     "date": "2029-10-31",
-    "grid": 47078.19,
-    "solar": 37075.69,
-    "savings": 10002.5,
+    "grid": 47064.35,
+    "solar": 37073.33,
+    "savings": 9991.02,
     "projected": true
    },
    {
     "date": "2029-11-30",
-    "grid": 47579.6,
-    "solar": 37061.18,
-    "savings": 10518.42,
+    "grid": 47565.36,
+    "solar": 37058.75,
+    "savings": 10506.6,
     "projected": true
    },
    {
     "date": "2029-12-31",
-    "grid": 48097.72,
-    "solar": 37046.18,
-    "savings": 11051.54,
+    "grid": 48083.06,
+    "solar": 37043.69,
+    "savings": 11039.37,
     "projected": true
    },
    {
     "date": "2030-01-31",
-    "grid": 48615.85,
-    "solar": 37031.19,
-    "savings": 11584.66,
+    "grid": 48600.77,
+    "solar": 37028.63,
+    "savings": 11572.14,
     "projected": true
    },
    {
     "date": "2030-02-28",
-    "grid": 49083.83,
-    "solar": 37017.65,
-    "savings": 12066.18,
+    "grid": 49068.38,
+    "solar": 37015.03,
+    "savings": 12053.35,
     "projected": true
    },
    {
     "date": "2030-03-31",
-    "grid": 49601.95,
-    "solar": 37002.66,
-    "savings": 12599.3,
+    "grid": 49586.09,
+    "solar": 36999.97,
+    "savings": 12586.12,
     "projected": true
    },
    {
     "date": "2030-04-30",
-    "grid": 50103.36,
-    "solar": 36988.15,
-    "savings": 13115.22,
+    "grid": 50087.09,
+    "solar": 36985.39,
+    "savings": 13101.7,
     "projected": true
    },
    {
     "date": "2030-05-31",
-    "grid": 50621.49,
-    "solar": 36973.15,
-    "savings": 13648.33,
+    "grid": 50604.8,
+    "solar": 36970.33,
+    "savings": 13634.47,
     "projected": true
    },
    {
     "date": "2030-06-30",
-    "grid": 51122.9,
-    "solar": 36958.64,
-    "savings": 14164.25,
+    "grid": 51105.81,
+    "solar": 36955.76,
+    "savings": 14150.05,
     "projected": true
    },
    {
     "date": "2030-07-31",
-    "grid": 51641.02,
-    "solar": 36943.65,
-    "savings": 14697.37,
+    "grid": 51623.52,
+    "solar": 36940.7,
+    "savings": 14682.82,
     "projected": true
    },
    {
     "date": "2030-08-31",
-    "grid": 52159.15,
-    "solar": 36928.66,
-    "savings": 15230.49,
+    "grid": 52141.22,
+    "solar": 36925.64,
+    "savings": 15215.58,
     "projected": true
    },
    {
     "date": "2030-09-30",
-    "grid": 52660.56,
-    "solar": 36914.15,
-    "savings": 15746.41,
+    "grid": 52642.23,
+    "solar": 36911.07,
+    "savings": 15731.16,
     "projected": true
    },
    {
     "date": "2030-10-26",
-    "grid": 53095.11,
-    "solar": 36901.57,
-    "savings": 16193.54,
+    "grid": 53076.44,
+    "solar": 36898.43,
+    "savings": 16178.0,
     "projected": true
    },
    {
     "date": "2030-10-31",
-    "grid": 53181.61,
-    "solar": 36899.39,
-    "savings": 16282.22,
+    "grid": 53162.86,
+    "solar": 36896.24,
+    "savings": 16266.62,
     "projected": true
    },
    {
     "date": "2030-11-30",
-    "grid": 53700.57,
-    "solar": 36886.26,
-    "savings": 16814.3,
+    "grid": 53681.4,
+    "solar": 36883.05,
+    "savings": 16798.35,
     "projected": true
    },
    {
     "date": "2030-12-31",
-    "grid": 54236.82,
-    "solar": 36872.7,
-    "savings": 17364.12,
+    "grid": 54217.23,
+    "solar": 36869.42,
+    "savings": 17347.81,
     "projected": true
    },
    {
     "date": "2031-01-31",
-    "grid": 54773.08,
-    "solar": 36859.14,
-    "savings": 17913.94,
+    "grid": 54753.06,
+    "solar": 36855.79,
+    "savings": 17897.26,
     "projected": true
    },
    {
     "date": "2031-02-28",
-    "grid": 55257.44,
-    "solar": 36846.89,
-    "savings": 18410.55,
+    "grid": 55237.03,
+    "solar": 36843.48,
+    "savings": 18393.55,
     "projected": true
    },
    {
     "date": "2031-03-31",
-    "grid": 55793.7,
-    "solar": 36833.33,
-    "savings": 18960.37,
+    "grid": 55772.86,
+    "solar": 36829.85,
+    "savings": 18943.0,
     "projected": true
    },
    {
     "date": "2031-04-30",
-    "grid": 56312.66,
-    "solar": 36820.21,
-    "savings": 19492.45,
+    "grid": 56291.4,
+    "solar": 36816.67,
+    "savings": 19474.73,
     "projected": true
    },
    {
     "date": "2031-05-31",
-    "grid": 56848.92,
-    "solar": 36806.65,
-    "savings": 20042.27,
+    "grid": 56827.23,
+    "solar": 36803.04,
+    "savings": 20024.19,
     "projected": true
    },
    {
     "date": "2031-06-30",
-    "grid": 57367.88,
-    "solar": 36793.52,
-    "savings": 20574.36,
+    "grid": 57345.77,
+    "solar": 36789.85,
+    "savings": 20555.92,
     "projected": true
    },
    {
     "date": "2031-07-31",
-    "grid": 57904.14,
-    "solar": 36779.96,
-    "savings": 21124.18,
+    "grid": 57881.59,
+    "solar": 36776.22,
+    "savings": 21105.37,
     "projected": true
    },
    {
     "date": "2031-08-31",
-    "grid": 58440.4,
-    "solar": 36766.4,
-    "savings": 21674.0,
+    "grid": 58417.42,
+    "solar": 36762.59,
+    "savings": 21654.83,
     "projected": true
    },
    {
     "date": "2031-09-30",
-    "grid": 58959.36,
-    "solar": 36753.28,
-    "savings": 22206.08,
+    "grid": 58935.96,
+    "solar": 36749.4,
+    "savings": 22186.56,
     "projected": true
    },
    {
     "date": "2031-10-26",
-    "grid": 59409.12,
-    "solar": 36741.9,
-    "savings": 22667.22,
+    "grid": 59385.37,
+    "solar": 36737.97,
+    "savings": 22647.39,
     "projected": true
    },
    {
     "date": "2031-10-31",
-    "grid": 59498.64,
-    "solar": 36739.95,
-    "savings": 22758.69,
+    "grid": 59474.82,
+    "solar": 36736.01,
+    "savings": 22738.8,
     "projected": true
    },
    {
     "date": "2031-11-30",
-    "grid": 60035.77,
-    "solar": 36728.26,
-    "savings": 23307.51,
+    "grid": 60011.51,
+    "solar": 36724.25,
+    "savings": 23287.26,
     "projected": true
    },
    {
     "date": "2031-12-31",
-    "grid": 60590.79,
-    "solar": 36716.17,
-    "savings": 23874.62,
+    "grid": 60566.09,
+    "solar": 36712.09,
+    "savings": 23853.99,
     "projected": true
    },
    {
     "date": "2032-01-31",
-    "grid": 61145.82,
-    "solar": 36704.08,
-    "savings": 24441.74,
+    "grid": 61120.67,
+    "solar": 36699.94,
+    "savings": 24420.73,
     "projected": true
    },
    {
     "date": "2032-02-29",
-    "grid": 61665.04,
-    "solar": 36692.77,
-    "savings": 24972.27,
+    "grid": 61639.47,
+    "solar": 36688.57,
+    "savings": 24950.9,
     "projected": true
    },
    {
     "date": "2032-03-31",
-    "grid": 62220.07,
-    "solar": 36680.68,
-    "savings": 25539.38,
+    "grid": 62194.05,
+    "solar": 36676.41,
+    "savings": 25517.64,
     "projected": true
    },
    {
     "date": "2032-04-30",
-    "grid": 62757.19,
-    "solar": 36668.98,
-    "savings": 26088.2,
+    "grid": 62730.74,
+    "solar": 36664.65,
+    "savings": 26066.09,
     "projected": true
    },
    {
     "date": "2032-05-31",
-    "grid": 63312.22,
-    "solar": 36656.9,
-    "savings": 26655.32,
+    "grid": 63285.32,
+    "solar": 36652.49,
+    "savings": 26632.83,
     "projected": true
    },
    {
     "date": "2032-06-30",
-    "grid": 63849.34,
-    "solar": 36645.2,
-    "savings": 27204.14,
+    "grid": 63822.01,
+    "solar": 36640.73,
+    "savings": 27181.29,
     "projected": true
    },
    {
     "date": "2032-07-31",
-    "grid": 64404.37,
-    "solar": 36633.11,
-    "savings": 27771.26,
+    "grid": 64376.59,
+    "solar": 36628.57,
+    "savings": 27748.02,
     "projected": true
    },
    {
     "date": "2032-08-31",
-    "grid": 64959.39,
-    "solar": 36621.02,
-    "savings": 28338.37,
+    "grid": 64931.17,
+    "solar": 36616.41,
+    "savings": 28314.76,
     "projected": true
    },
    {
     "date": "2032-09-30",
-    "grid": 65496.52,
-    "solar": 36609.32,
-    "savings": 28887.19,
+    "grid": 65467.86,
+    "solar": 36604.65,
+    "savings": 28863.21,
     "projected": true
    },
    {
     "date": "2032-10-26",
-    "grid": 65962.02,
-    "solar": 36599.18,
-    "savings": 29362.84,
+    "grid": 65933.0,
+    "solar": 36594.45,
+    "savings": 29338.54,
     "projected": true
    },
    {
     "date": "2032-10-31",
-    "grid": 66054.68,
-    "solar": 36597.48,
-    "savings": 29457.2,
+    "grid": 66025.58,
+    "solar": 36592.74,
+    "savings": 29432.84,
     "projected": true
    },
    {
     "date": "2032-11-30",
-    "grid": 66610.6,
-    "solar": 36587.25,
-    "savings": 30023.35,
+    "grid": 66581.05,
+    "solar": 36582.44,
+    "savings": 29998.61,
     "projected": true
    },
    {
     "date": "2032-12-31",
-    "grid": 67185.05,
-    "solar": 36576.67,
-    "savings": 30608.38,
+    "grid": 67155.04,
+    "solar": 36571.8,
+    "savings": 30583.25,
     "projected": true
    },
    {
     "date": "2033-01-31",
-    "grid": 67759.5,
-    "solar": 36566.1,
-    "savings": 31193.41,
+    "grid": 67729.04,
+    "solar": 36561.15,
+    "savings": 31167.88,
     "projected": true
    },
    {
     "date": "2033-02-28",
-    "grid": 68278.36,
-    "solar": 36556.54,
-    "savings": 31721.82,
+    "grid": 68247.48,
+    "solar": 36551.54,
+    "savings": 31695.94,
     "projected": true
    },
    {
     "date": "2033-03-31",
-    "grid": 68852.82,
-    "solar": 36545.97,
-    "savings": 32306.85,
+    "grid": 68821.47,
+    "solar": 36540.9,
+    "savings": 32280.57,
     "projected": true
    },
    {
     "date": "2033-04-30",
-    "grid": 69408.74,
-    "solar": 36535.74,
-    "savings": 32873.0,
+    "grid": 69376.95,
+    "solar": 36530.6,
+    "savings": 32846.35,
     "projected": true
    },
    {
     "date": "2033-05-31",
-    "grid": 69983.19,
-    "solar": 36525.16,
-    "savings": 33458.03,
+    "grid": 69950.94,
+    "solar": 36519.96,
+    "savings": 33430.98,
     "projected": true
    },
    {
     "date": "2033-06-30",
-    "grid": 70539.11,
-    "solar": 36514.93,
-    "savings": 34024.19,
+    "grid": 70506.42,
+    "solar": 36509.66,
+    "savings": 33996.76,
     "projected": true
    },
    {
     "date": "2033-07-31",
-    "grid": 71113.57,
-    "solar": 36504.35,
-    "savings": 34609.22,
+    "grid": 71080.41,
+    "solar": 36499.01,
+    "savings": 34581.39,
     "projected": true
    },
    {
     "date": "2033-08-31",
-    "grid": 71688.02,
-    "solar": 36493.78,
-    "savings": 35194.24,
+    "grid": 71654.4,
+    "solar": 36488.37,
+    "savings": 35166.03,
     "projected": true
    },
    {
     "date": "2033-09-30",
-    "grid": 72243.94,
-    "solar": 36483.54,
-    "savings": 35760.4,
+    "grid": 72209.87,
+    "solar": 36478.07,
+    "savings": 35731.8,
     "projected": true
    },
    {
     "date": "2033-10-26",
-    "grid": 72725.74,
-    "solar": 36474.67,
-    "savings": 36251.07,
+    "grid": 72691.29,
+    "solar": 36469.14,
+    "savings": 36222.14,
     "projected": true
    },
    {
     "date": "2033-10-31",
-    "grid": 72821.64,
-    "solar": 36473.22,
-    "savings": 36348.42,
+    "grid": 72787.11,
+    "solar": 36467.68,
+    "savings": 36319.43,
     "projected": true
    },
    {
     "date": "2033-11-30",
-    "grid": 73397.02,
-    "solar": 36464.49,
-    "savings": 36932.53,
+    "grid": 73362.02,
+    "solar": 36458.89,
+    "savings": 36903.14,
     "projected": true
    },
    {
     "date": "2033-12-31",
-    "grid": 73991.58,
-    "solar": 36455.47,
-    "savings": 37536.11,
+    "grid": 73956.1,
+    "solar": 36449.8,
+    "savings": 37506.31,
     "projected": true
    },
    {
     "date": "2034-01-31",
-    "grid": 74586.14,
-    "solar": 36446.45,
-    "savings": 38139.68,
+    "grid": 74550.18,
+    "solar": 36440.71,
+    "savings": 38109.47,
     "projected": true
    },
    {
     "date": "2034-02-28",
-    "grid": 75123.16,
-    "solar": 36438.31,
-    "savings": 38684.85,
+    "grid": 75086.77,
+    "solar": 36432.5,
+    "savings": 38654.27,
     "projected": true
    },
    {
     "date": "2034-03-31",
-    "grid": 75717.72,
-    "solar": 36429.29,
-    "savings": 39288.43,
+    "grid": 75680.85,
+    "solar": 36423.42,
+    "savings": 39257.44,
     "projected": true
    },
    {
     "date": "2034-04-30",
-    "grid": 76293.1,
-    "solar": 36420.56,
-    "savings": 39872.54,
+    "grid": 76255.77,
+    "solar": 36414.62,
+    "savings": 39841.15,
     "projected": true
    },
    {
     "date": "2034-05-31",
-    "grid": 76887.66,
-    "solar": 36411.54,
-    "savings": 40476.12,
+    "grid": 76849.85,
+    "solar": 36405.54,
+    "savings": 40444.31,
     "projected": true
    },
    {
     "date": "2034-06-30",
-    "grid": 77463.04,
-    "solar": 36402.81,
-    "savings": 41060.23,
+    "grid": 77424.77,
+    "solar": 36396.74,
+    "savings": 41028.02,
     "projected": true
    },
    {
     "date": "2034-07-31",
-    "grid": 78057.6,
-    "solar": 36393.8,
-    "savings": 41663.8,
+    "grid": 78018.85,
+    "solar": 36387.66,
+    "savings": 41631.19,
     "projected": true
    },
    {
     "date": "2034-08-31",
-    "grid": 78652.16,
-    "solar": 36384.78,
-    "savings": 42267.38,
+    "grid": 78612.93,
+    "solar": 36378.57,
+    "savings": 42234.36,
     "projected": true
    },
    {
     "date": "2034-09-30",
-    "grid": 79227.54,
-    "solar": 36376.05,
-    "savings": 42851.49,
+    "grid": 79187.85,
+    "solar": 36369.78,
+    "savings": 42818.07,
     "projected": true
    },
    {
     "date": "2034-10-26",
-    "grid": 79726.2,
-    "solar": 36368.48,
-    "savings": 43357.72,
+    "grid": 79686.11,
+    "solar": 36362.15,
+    "savings": 43323.95,
     "projected": true
    },
    {
     "date": "2034-10-31",
-    "grid": 79825.46,
-    "solar": 36367.29,
-    "savings": 43458.17,
+    "grid": 79785.28,
+    "solar": 36360.95,
+    "savings": 43424.33,
     "projected": true
    },
    {
     "date": "2034-11-30",
-    "grid": 80420.97,
-    "solar": 36360.11,
-    "savings": 44060.86,
+    "grid": 80380.32,
+    "solar": 36353.7,
+    "savings": 44026.62,
     "projected": true
    },
    {
     "date": "2034-12-31",
-    "grid": 81036.34,
-    "solar": 36352.69,
-    "savings": 44683.65,
+    "grid": 80995.19,
+    "solar": 36346.21,
+    "savings": 44648.98,
     "projected": true
    },
    {
     "date": "2035-01-31",
-    "grid": 81651.71,
-    "solar": 36345.27,
-    "savings": 45306.44,
+    "grid": 81610.07,
+    "solar": 36338.73,
+    "savings": 45271.34,
     "projected": true
    },
    {
     "date": "2035-02-28",
-    "grid": 82207.53,
-    "solar": 36338.57,
-    "savings": 45868.96,
+    "grid": 82165.44,
+    "solar": 36331.96,
+    "savings": 45833.47,
     "projected": true
    },
    {
     "date": "2035-03-31",
-    "grid": 82822.9,
-    "solar": 36331.15,
-    "savings": 46491.74,
+    "grid": 82780.31,
+    "solar": 36324.48,
+    "savings": 46455.83,
     "projected": true
    },
    {
     "date": "2035-04-30",
-    "grid": 83418.41,
-    "solar": 36323.97,
-    "savings": 47094.44,
+    "grid": 83375.35,
+    "solar": 36317.23,
+    "savings": 47058.12,
     "projected": true
    },
    {
     "date": "2035-05-31",
-    "grid": 84033.78,
-    "solar": 36316.55,
-    "savings": 47717.23,
+    "grid": 83990.22,
+    "solar": 36309.74,
+    "savings": 47680.48,
     "projected": true
    },
    {
     "date": "2035-06-30",
-    "grid": 84629.3,
-    "solar": 36309.37,
-    "savings": 48319.93,
+    "grid": 84585.26,
+    "solar": 36302.5,
+    "savings": 48282.77,
     "projected": true
    },
    {
     "date": "2035-07-31",
-    "grid": 85244.67,
-    "solar": 36301.96,
-    "savings": 48942.71,
+    "grid": 85200.13,
+    "solar": 36295.01,
+    "savings": 48905.13,
     "projected": true
    },
    {
     "date": "2035-08-31",
-    "grid": 85860.04,
-    "solar": 36294.54,
-    "savings": 49565.5,
+    "grid": 85815.01,
+    "solar": 36287.52,
+    "savings": 49527.49,
     "projected": true
    },
    {
     "date": "2035-09-30",
-    "grid": 86455.56,
-    "solar": 36287.36,
-    "savings": 50168.2,
+    "grid": 86410.05,
+    "solar": 36280.27,
+    "savings": 50129.77,
     "projected": true
    },
    {
     "date": "2035-10-26",
-    "grid": 86971.67,
-    "solar": 36281.13,
-    "savings": 50690.54,
+    "grid": 86925.75,
+    "solar": 36273.99,
+    "savings": 50651.75,
     "projected": true
    },
    {
     "date": "2035-10-31",
-    "grid": 87074.4,
-    "solar": 36280.2,
-    "savings": 50794.2,
+    "grid": 87028.39,
+    "solar": 36273.05,
+    "savings": 50755.34,
     "projected": true
    },
    {
     "date": "2035-11-30",
-    "grid": 87690.76,
-    "solar": 36274.62,
-    "savings": 51416.14,
+    "grid": 87644.26,
+    "solar": 36267.4,
+    "savings": 51376.86,
     "projected": true
    },
    {
     "date": "2035-12-31",
-    "grid": 88327.67,
-    "solar": 36268.85,
-    "savings": 52058.82,
+    "grid": 88280.65,
+    "solar": 36261.56,
+    "savings": 52019.09,
     "projected": true
    },
    {
     "date": "2036-01-31",
-    "grid": 88964.57,
-    "solar": 36263.07,
-    "savings": 52701.5,
+    "grid": 88917.05,
+    "solar": 36255.72,
+    "savings": 52661.33,
     "projected": true
    },
    {
     "date": "2036-02-29",
-    "grid": 89560.39,
-    "solar": 36257.67,
-    "savings": 53302.72,
+    "grid": 89512.38,
+    "solar": 36250.25,
+    "savings": 53262.13,
     "projected": true
    },
    {
     "date": "2036-03-31",
-    "grid": 90197.3,
-    "solar": 36251.9,
-    "savings": 53945.4,
+    "grid": 90148.78,
+    "solar": 36244.41,
+    "savings": 53904.37,
     "projected": true
    },
    {
     "date": "2036-04-30",
-    "grid": 90813.66,
-    "solar": 36246.31,
-    "savings": 54567.34,
+    "grid": 90764.64,
+    "solar": 36238.76,
+    "savings": 54525.89,
     "projected": true
    },
    {
     "date": "2036-05-31",
-    "grid": 91450.57,
-    "solar": 36240.54,
-    "savings": 55210.02,
+    "grid": 91401.04,
+    "solar": 36232.91,
+    "savings": 55168.12,
     "projected": true
    },
    {
     "date": "2036-06-30",
-    "grid": 92066.93,
-    "solar": 36234.96,
-    "savings": 55831.97,
+    "grid": 92016.9,
+    "solar": 36227.26,
+    "savings": 55789.64,
     "projected": true
    },
    {
     "date": "2036-07-31",
-    "grid": 92703.83,
-    "solar": 36229.18,
-    "savings": 56474.65,
+    "grid": 92653.3,
+    "solar": 36221.42,
+    "savings": 56431.88,
     "projected": true
    },
    {
     "date": "2036-08-31",
-    "grid": 93340.74,
-    "solar": 36223.41,
-    "savings": 57117.33,
+    "grid": 93289.69,
+    "solar": 36215.58,
+    "savings": 57074.11,
     "projected": true
    },
    {
     "date": "2036-09-30",
-    "grid": 93957.1,
-    "solar": 36217.83,
-    "savings": 57739.28,
+    "grid": 93905.56,
+    "solar": 36209.92,
+    "savings": 57695.63,
     "projected": true
    },
    {
     "date": "2036-10-26",
-    "grid": 94491.28,
-    "solar": 36212.98,
-    "savings": 58278.3,
+    "grid": 94439.31,
+    "solar": 36205.02,
+    "savings": 58234.28,
     "projected": true
    },
    {
     "date": "2036-10-31",
-    "grid": 94597.6,
-    "solar": 36212.33,
-    "savings": 58385.28,
+    "grid": 94545.54,
+    "solar": 36204.36,
+    "savings": 58341.19,
     "projected": true
    },
    {
     "date": "2036-11-30",
-    "grid": 95235.54,
-    "solar": 36208.38,
-    "savings": 59027.16,
+    "grid": 95182.96,
+    "solar": 36200.34,
+    "savings": 58982.62,
     "projected": true
    },
    {
     "date": "2036-12-31",
-    "grid": 95894.74,
-    "solar": 36204.3,
-    "savings": 59690.44,
+    "grid": 95841.63,
+    "solar": 36196.19,
+    "savings": 59645.44,
     "projected": true
    },
    {
     "date": "2037-01-31",
-    "grid": 96553.94,
-    "solar": 36200.22,
-    "savings": 60353.71,
+    "grid": 96500.3,
+    "solar": 36192.05,
+    "savings": 60308.26,
     "projected": true
    },
    {
     "date": "2037-02-28",
-    "grid": 97149.34,
-    "solar": 36196.54,
-    "savings": 60952.8,
+    "grid": 97095.23,
+    "solar": 36188.3,
+    "savings": 60906.93,
     "projected": true
    },
    {
     "date": "2037-03-31",
-    "grid": 97808.54,
-    "solar": 36192.46,
-    "savings": 61616.08,
+    "grid": 97753.9,
+    "solar": 36184.15,
+    "savings": 61569.75,
     "projected": true
    },
    {
     "date": "2037-04-30",
-    "grid": 98446.47,
-    "solar": 36188.51,
-    "savings": 62257.96,
+    "grid": 98391.32,
+    "solar": 36180.14,
+    "savings": 62211.18,
     "projected": true
    },
    {
     "date": "2037-05-31",
-    "grid": 99105.67,
-    "solar": 36184.43,
-    "savings": 62921.24,
+    "grid": 99049.99,
+    "solar": 36175.99,
+    "savings": 62874.0,
     "projected": true
    },
    {
     "date": "2037-06-30",
-    "grid": 99743.61,
-    "solar": 36180.48,
-    "savings": 63563.12,
+    "grid": 99687.41,
+    "solar": 36171.97,
+    "savings": 63515.43,
     "projected": true
    },
    {
     "date": "2037-07-31",
-    "grid": 100402.8,
-    "solar": 36176.4,
-    "savings": 64226.4,
+    "grid": 100346.08,
+    "solar": 36167.83,
+    "savings": 64178.25,
     "projected": true
    },
    {
     "date": "2037-08-31",
-    "grid": 101062.0,
-    "solar": 36172.32,
-    "savings": 64889.68,
+    "grid": 101004.74,
+    "solar": 36163.68,
+    "savings": 64841.07,
     "projected": true
    },
    {
     "date": "2037-09-30",
-    "grid": 101699.94,
-    "solar": 36168.38,
-    "savings": 65531.56,
+    "grid": 101642.17,
+    "solar": 36159.66,
+    "savings": 65482.5,
     "projected": true
    },
    {
     "date": "2037-10-26",
-    "grid": 102252.81,
-    "solar": 36164.95,
-    "savings": 66087.86,
+    "grid": 102194.6,
+    "solar": 36156.18,
+    "savings": 66038.41,
     "projected": true
    },
    {
     "date": "2037-10-31",
-    "grid": 102362.86,
-    "solar": 36164.58,
-    "savings": 66198.28,
+    "grid": 102304.55,
+    "solar": 36155.8,
+    "savings": 66148.76,
     "projected": true
    },
    {
     "date": "2037-11-30",
-    "grid": 103023.12,
-    "solar": 36162.32,
-    "savings": 66860.8,
+    "grid": 102964.28,
+    "solar": 36153.47,
+    "savings": 66810.81,
     "projected": true
    },
    {
     "date": "2037-12-31",
-    "grid": 103705.39,
-    "solar": 36159.98,
-    "savings": 67545.41,
+    "grid": 103646.0,
+    "solar": 36151.06,
+    "savings": 67494.94,
     "projected": true
    },
    {
     "date": "2038-01-31",
-    "grid": 104387.66,
-    "solar": 36157.64,
-    "savings": 68230.01,
+    "grid": 104327.73,
+    "solar": 36148.66,
+    "savings": 68179.07,
     "projected": true
    },
    {
     "date": "2038-02-28",
-    "grid": 105003.9,
-    "solar": 36155.53,
-    "savings": 68848.37,
+    "grid": 104943.47,
+    "solar": 36146.48,
+    "savings": 68796.99,
     "projected": true
    },
    {
     "date": "2038-03-31",
-    "grid": 105686.17,
-    "solar": 36153.2,
-    "savings": 69532.97,
+    "grid": 105625.2,
+    "solar": 36144.08,
+    "savings": 69481.12,
     "projected": true
    },
    {
     "date": "2038-04-30",
-    "grid": 106346.43,
-    "solar": 36150.94,
-    "savings": 70195.5,
+    "grid": 106284.93,
+    "solar": 36141.75,
+    "savings": 70143.18,
     "projected": true
    },
    {
     "date": "2038-05-31",
-    "grid": 107028.7,
-    "solar": 36148.6,
-    "savings": 70880.1,
+    "grid": 106966.65,
+    "solar": 36139.34,
+    "savings": 70827.31,
     "projected": true
    },
    {
     "date": "2038-06-30",
-    "grid": 107688.96,
-    "solar": 36146.34,
-    "savings": 71542.63,
+    "grid": 107626.38,
+    "solar": 36137.01,
+    "savings": 71489.36,
     "projected": true
    },
    {
     "date": "2038-07-31",
-    "grid": 108371.23,
-    "solar": 36144.0,
-    "savings": 72227.23,
+    "grid": 108308.1,
+    "solar": 36134.61,
+    "savings": 72173.49,
     "projected": true
    },
    {
     "date": "2038-08-31",
-    "grid": 109053.5,
-    "solar": 36141.67,
-    "savings": 72911.84,
+    "grid": 108989.82,
+    "solar": 36132.2,
+    "savings": 72857.62,
     "projected": true
    },
    {
     "date": "2038-09-30",
-    "grid": 109713.77,
-    "solar": 36139.4,
-    "savings": 73574.36,
+    "grid": 109649.55,
+    "solar": 36129.87,
+    "savings": 73519.68,
     "projected": true
    },
    {
     "date": "2038-10-26",
-    "grid": 110285.99,
-    "solar": 36137.44,
-    "savings": 74148.55,
+    "grid": 110221.32,
+    "solar": 36127.85,
+    "savings": 74093.46,
     "projected": true
    },
    {
     "date": "2038-10-31",
-    "grid": 110399.89,
-    "solar": 36137.36,
-    "savings": 74262.53,
+    "grid": 110335.12,
+    "solar": 36127.76,
+    "savings": 74207.36,
     "projected": true
    },
    {
     "date": "2038-11-30",
-    "grid": 111083.26,
-    "solar": 36136.83,
-    "savings": 74946.43,
+    "grid": 111017.94,
+    "solar": 36127.16,
+    "savings": 74890.78,
     "projected": true
    },
    {
     "date": "2038-12-31",
-    "grid": 111789.41,
-    "solar": 36136.29,
-    "savings": 75653.12,
+    "grid": 111723.52,
+    "solar": 36126.55,
+    "savings": 75596.97,
     "projected": true
    },
    {
     "date": "2039-01-31",
-    "grid": 112495.56,
-    "solar": 36135.75,
-    "savings": 76359.81,
+    "grid": 112429.11,
+    "solar": 36125.94,
+    "savings": 76303.17,
     "projected": true
    },
    {
     "date": "2039-02-28",
-    "grid": 113133.37,
-    "solar": 36135.26,
-    "savings": 76998.11,
+    "grid": 113066.41,
+    "solar": 36125.38,
+    "savings": 76941.02,
     "projected": true
    },
    {
     "date": "2039-03-31",
-    "grid": 113839.52,
-    "solar": 36134.71,
-    "savings": 77704.8,
+    "grid": 113771.99,
+    "solar": 36124.77,
+    "savings": 77647.22,
     "projected": true
    },
    {
     "date": "2039-04-30",
-    "grid": 114522.89,
-    "solar": 36134.19,
-    "savings": 78388.7,
+    "grid": 114454.81,
+    "solar": 36124.18,
+    "savings": 78330.63,
     "projected": true
    },
    {
     "date": "2039-05-31",
-    "grid": 115229.04,
-    "solar": 36133.65,
-    "savings": 79095.39,
+    "grid": 115160.39,
+    "solar": 36123.56,
+    "savings": 79036.83,
     "projected": true
    },
    {
     "date": "2039-06-30",
-    "grid": 115912.41,
-    "solar": 36133.12,
-    "savings": 79779.29,
+    "grid": 115843.21,
+    "solar": 36122.97,
+    "savings": 79720.24,
     "projected": true
    },
    {
     "date": "2039-07-31",
-    "grid": 116618.56,
-    "solar": 36132.58,
-    "savings": 80485.98,
+    "grid": 116548.79,
+    "solar": 36122.36,
+    "savings": 80426.44,
     "projected": true
    },
    {
     "date": "2039-08-31",
-    "grid": 117324.71,
-    "solar": 36132.04,
-    "savings": 81192.67,
+    "grid": 117254.38,
+    "solar": 36121.74,
+    "savings": 81132.63,
     "projected": true
    },
    {
     "date": "2039-09-30",
-    "grid": 118008.08,
-    "solar": 36131.51,
-    "savings": 81876.57,
+    "grid": 117937.2,
+    "solar": 36121.15,
+    "savings": 81816.05,
     "projected": true
    },
    {
     "date": "2039-10-26",
-    "grid": 118600.33,
-    "solar": 36131.05,
-    "savings": 82469.28,
+    "grid": 118528.98,
+    "solar": 36120.63,
+    "savings": 82408.34,
     "projected": true
    },
    {
     "date": "2039-10-31",
-    "grid": 118718.21,
-    "solar": 36131.26,
-    "savings": 82586.95,
+    "grid": 118646.76,
+    "solar": 36120.83,
+    "savings": 82525.93,
     "projected": true
    },
    {
     "date": "2039-11-30",
-    "grid": 119425.5,
-    "solar": 36132.53,
-    "savings": 83292.98,
+    "grid": 119353.48,
+    "solar": 36122.03,
+    "savings": 83231.46,
     "projected": true
    },
    {
     "date": "2039-12-31",
-    "grid": 120156.37,
-    "solar": 36133.83,
-    "savings": 84022.54,
+    "grid": 120083.76,
+    "solar": 36123.26,
+    "savings": 83960.5,
     "projected": true
    },
    {
     "date": "2040-01-31",
-    "grid": 120887.23,
-    "solar": 36135.13,
-    "savings": 84752.1,
+    "grid": 120814.04,
+    "solar": 36124.49,
+    "savings": 84689.54,
     "projected": true
    },
    {
     "date": "2040-02-29",
-    "grid": 121570.94,
-    "solar": 36136.35,
-    "savings": 85434.59,
+    "grid": 121497.2,
+    "solar": 36125.65,
+    "savings": 85371.55,
     "projected": true
    },
    {
     "date": "2040-03-31",
-    "grid": 122301.81,
-    "solar": 36137.66,
-    "savings": 86164.15,
+    "grid": 122227.48,
+    "solar": 36126.88,
+    "savings": 86100.6,
     "projected": true
    },
    {
     "date": "2040-04-30",
-    "grid": 123009.1,
-    "solar": 36138.92,
-    "savings": 86870.18,
+    "grid": 122934.2,
+    "solar": 36128.07,
+    "savings": 86806.12,
     "projected": true
    },
    {
     "date": "2040-05-31",
-    "grid": 123739.96,
-    "solar": 36140.22,
-    "savings": 87599.74,
+    "grid": 123664.47,
+    "solar": 36129.31,
+    "savings": 87535.17,
     "projected": true
    },
    {
     "date": "2040-06-30",
-    "grid": 124447.25,
-    "solar": 36141.48,
-    "savings": 88305.77,
+    "grid": 124371.19,
+    "solar": 36130.5,
+    "savings": 88240.69,
     "projected": true
    },
    {
     "date": "2040-07-31",
-    "grid": 125178.12,
-    "solar": 36142.79,
-    "savings": 89035.33,
+    "grid": 125101.47,
+    "solar": 36131.73,
+    "savings": 88969.74,
     "projected": true
    },
    {
     "date": "2040-08-31",
-    "grid": 125908.98,
-    "solar": 36144.09,
-    "savings": 89764.89,
+    "grid": 125831.75,
+    "solar": 36132.97,
+    "savings": 89698.78,
     "projected": true
    },
    {
     "date": "2040-09-30",
-    "grid": 126616.27,
-    "solar": 36145.35,
-    "savings": 90470.92,
+    "grid": 126538.47,
+    "solar": 36134.16,
+    "savings": 90404.31,
     "projected": true
    },
    {
     "date": "2040-10-26",
-    "grid": 127229.25,
-    "solar": 36146.44,
-    "savings": 91082.81,
+    "grid": 127150.96,
+    "solar": 36135.19,
+    "savings": 91015.76,
     "projected": true
    },
    {
     "date": "2040-10-31",
-    "grid": 127351.26,
-    "solar": 36151.74,
-    "savings": 91199.52,
+    "grid": 127272.87,
+    "solar": 36140.35,
+    "savings": 91132.51,
     "projected": true
    },
    {
     "date": "2040-11-30",
-    "grid": 128083.3,
-    "solar": 36183.52,
-    "savings": 91899.79,
+    "grid": 128004.32,
+    "solar": 36171.31,
+    "savings": 91833.01,
     "projected": true
    },
    {
     "date": "2040-12-31",
-    "grid": 128839.75,
-    "solar": 36216.35,
-    "savings": 92623.4,
+    "grid": 128760.16,
+    "solar": 36203.31,
+    "savings": 92556.85,
     "projected": true
    },
    {
     "date": "2041-01-31",
-    "grid": 129596.19,
-    "solar": 36249.19,
-    "savings": 93347.01,
+    "grid": 129515.99,
+    "solar": 36235.3,
+    "savings": 93280.7,
     "projected": true
    },
    {
     "date": "2041-02-28",
-    "grid": 130279.43,
-    "solar": 36278.85,
-    "savings": 94000.59,
+    "grid": 130198.69,
+    "solar": 36264.19,
+    "savings": 93934.49,
     "projected": true
    },
    {
     "date": "2041-03-31",
-    "grid": 131035.88,
-    "solar": 36311.68,
-    "savings": 94724.2,
+    "grid": 130954.52,
+    "solar": 36296.19,
+    "savings": 94658.34,
     "projected": true
    },
    {
     "date": "2041-04-30",
-    "grid": 131767.92,
-    "solar": 36343.46,
-    "savings": 95424.47,
+    "grid": 131685.98,
+    "solar": 36327.15,
+    "savings": 95358.83,
     "projected": true
    },
    {
     "date": "2041-05-31",
-    "grid": 132524.37,
-    "solar": 36376.29,
-    "savings": 96148.07,
+    "grid": 132441.82,
+    "solar": 36359.14,
+    "savings": 96082.68,
     "projected": true
    },
    {
     "date": "2041-06-30",
-    "grid": 133256.41,
-    "solar": 36408.07,
-    "savings": 96848.34,
+    "grid": 133173.27,
+    "solar": 36390.1,
+    "savings": 96783.17,
     "projected": true
    },
    {
     "date": "2041-07-31",
-    "grid": 134012.86,
-    "solar": 36440.9,
-    "savings": 97571.95,
+    "grid": 133929.11,
+    "solar": 36422.09,
+    "savings": 97507.02,
     "projected": true
    },
    {
     "date": "2041-08-31",
-    "grid": 134769.3,
-    "solar": 36473.74,
-    "savings": 98295.56,
+    "grid": 134684.94,
+    "solar": 36454.08,
+    "savings": 98230.86,
     "projected": true
    },
    {
     "date": "2041-09-30",
-    "grid": 135501.34,
-    "solar": 36505.52,
-    "savings": 98995.83,
+    "grid": 135416.4,
+    "solar": 36485.04,
+    "savings": 98931.36,
     "projected": true
    },
    {
     "date": "2041-10-26",
-    "grid": 136135.78,
-    "solar": 36533.05,
-    "savings": 99602.73,
+    "grid": 136050.33,
+    "solar": 36511.87,
+    "savings": 99538.45,
     "projected": true
    },
    {
     "date": "2041-10-31",
-    "grid": 136262.06,
-    "solar": 36566.37,
-    "savings": 99695.69,
+    "grid": 136176.5,
+    "solar": 36545.12,
+    "savings": 99631.38,
     "projected": true
    },
    {
     "date": "2041-11-30",
-    "grid": 137019.72,
-    "solar": 36766.24,
-    "savings": 100253.49,
+    "grid": 136933.56,
+    "solar": 36744.61,
+    "savings": 100188.95,
     "projected": true
    },
    {
     "date": "2041-12-31",
-    "grid": 137802.65,
-    "solar": 36972.77,
-    "savings": 100829.88,
+    "grid": 137715.85,
+    "solar": 36950.75,
+    "savings": 100765.1,
     "projected": true
    },
    {
     "date": "2042-01-31",
-    "grid": 138585.57,
-    "solar": 37179.3,
-    "savings": 101406.26,
+    "grid": 138498.14,
+    "solar": 37156.89,
+    "savings": 101341.25,
     "projected": true
    },
    {
     "date": "2042-02-28",
-    "grid": 139292.72,
-    "solar": 37365.85,
-    "savings": 101926.87,
+    "grid": 139204.73,
+    "solar": 37343.08,
+    "savings": 101861.65,
     "projected": true
    },
    {
     "date": "2042-03-31",
-    "grid": 140075.64,
-    "solar": 37572.38,
-    "savings": 102503.26,
+    "grid": 139987.02,
+    "solar": 37549.21,
+    "savings": 102437.8,
     "projected": true
    },
    {
     "date": "2042-04-30",
-    "grid": 140833.31,
-    "solar": 37772.25,
-    "savings": 103061.05,
+    "grid": 140744.08,
+    "solar": 37748.7,
+    "savings": 102995.37,
     "projected": true
    },
    {
     "date": "2042-05-31",
-    "grid": 141616.23,
-    "solar": 37978.79,
-    "savings": 103637.44,
+    "grid": 141526.37,
+    "solar": 37954.84,
+    "savings": 103571.53,
     "projected": true
    },
    {
     "date": "2042-06-30",
-    "grid": 142373.89,
-    "solar": 38178.66,
-    "savings": 104195.24,
+    "grid": 142283.42,
+    "solar": 38154.33,
+    "savings": 104129.09,
     "projected": true
    },
    {
     "date": "2042-07-31",
-    "grid": 143156.81,
-    "solar": 38385.19,
-    "savings": 104771.62,
+    "grid": 143065.71,
+    "solar": 38360.47,
+    "savings": 104705.25,
     "projected": true
    },
    {
     "date": "2042-08-31",
-    "grid": 143939.73,
-    "solar": 38591.72,
-    "savings": 105348.01,
+    "grid": 143848.01,
+    "solar": 38566.61,
+    "savings": 105281.4,
     "projected": true
    },
    {
     "date": "2042-09-30",
-    "grid": 144697.4,
-    "solar": 38791.59,
-    "savings": 105905.81,
+    "grid": 144605.06,
+    "solar": 38766.09,
+    "savings": 105838.97,
     "projected": true
    },
    {
     "date": "2042-10-26",
-    "grid": 145354.04,
-    "solar": 38964.81,
-    "savings": 106389.23,
+    "grid": 145261.18,
+    "solar": 38938.98,
+    "savings": 106322.19,
     "projected": true
    },
    {
     "date": "2042-10-31",
-    "grid": 145484.74,
-    "solar": 38999.69,
-    "savings": 106485.05,
+    "grid": 145391.77,
+    "solar": 38973.8,
+    "savings": 106417.97,
     "projected": true
    },
    {
     "date": "2042-11-30",
-    "grid": 146268.92,
-    "solar": 39208.97,
-    "savings": 107059.95,
+    "grid": 146175.32,
+    "solar": 39182.68,
+    "savings": 106992.64,
     "projected": true
    },
    {
     "date": "2042-12-31",
-    "grid": 147079.25,
-    "solar": 39425.23,
-    "savings": 107654.02,
+    "grid": 146984.99,
+    "solar": 39398.53,
+    "savings": 107586.46,
     "projected": true
    },
    {
     "date": "2043-01-31",
-    "grid": 147889.57,
-    "solar": 39641.48,
-    "savings": 108248.09,
+    "grid": 147794.67,
+    "solar": 39614.38,
+    "savings": 108180.29,
     "projected": true
    },
    {
     "date": "2043-02-28",
-    "grid": 148621.47,
-    "solar": 39836.8,
-    "savings": 108784.67,
+    "grid": 148525.98,
+    "solar": 39809.33,
+    "savings": 108716.65,
     "projected": true
    },
    {
     "date": "2043-03-31",
-    "grid": 149431.8,
-    "solar": 40053.06,
-    "savings": 109378.74,
+    "grid": 149335.65,
+    "solar": 40025.18,
+    "savings": 109310.47,
     "projected": true
    },
    {
     "date": "2043-04-30",
-    "grid": 150215.98,
-    "solar": 40262.34,
-    "savings": 109953.64,
+    "grid": 150119.21,
+    "solar": 40234.06,
+    "savings": 109885.14,
     "projected": true
    },
    {
     "date": "2043-05-31",
-    "grid": 151026.3,
-    "solar": 40478.59,
-    "savings": 110547.71,
+    "grid": 150928.88,
+    "solar": 40449.91,
+    "savings": 110478.97,
     "projected": true
    },
    {
     "date": "2043-06-30",
-    "grid": 151810.49,
-    "solar": 40687.87,
-    "savings": 111122.62,
+    "grid": 151712.43,
+    "solar": 40658.79,
+    "savings": 111053.64,
     "projected": true
    },
    {
     "date": "2043-07-31",
-    "grid": 152620.81,
-    "solar": 40904.12,
-    "savings": 111716.69,
+    "grid": 152522.1,
+    "solar": 40874.64,
+    "savings": 111647.46,
     "projected": true
    },
    {
     "date": "2043-08-31",
-    "grid": 153431.13,
-    "solar": 41120.37,
-    "savings": 112310.76,
+    "grid": 153331.77,
+    "solar": 41090.49,
+    "savings": 112241.29,
     "projected": true
    },
    {
     "date": "2043-09-30",
-    "grid": 154215.32,
-    "solar": 41329.65,
-    "savings": 112885.67,
+    "grid": 154115.33,
+    "solar": 41299.37,
+    "savings": 112815.96,
     "projected": true
    },
    {
     "date": "2043-10-26",
-    "grid": 154894.94,
-    "solar": 41511.02,
-    "savings": 113383.92,
+    "grid": 154794.41,
+    "solar": 41480.4,
+    "savings": 113314.0,
     "projected": true
    },
    {
     "date": "2043-10-31",
-    "grid": 155030.21,
-    "solar": 41547.52,
-    "savings": 113482.69,
+    "grid": 154929.57,
+    "solar": 41516.84,
+    "savings": 113412.73,
     "projected": true
    },
    {
     "date": "2043-11-30",
-    "grid": 155841.84,
-    "solar": 41766.53,
-    "savings": 114075.32,
+    "grid": 155740.55,
+    "solar": 41735.43,
+    "savings": 114005.11,
     "projected": true
    },
    {
     "date": "2043-12-31",
-    "grid": 156680.53,
-    "solar": 41992.83,
-    "savings": 114687.7,
+    "grid": 156578.56,
+    "solar": 41961.31,
+    "savings": 114617.24,
     "projected": true
    },
    {
     "date": "2044-01-31",
-    "grid": 157519.21,
-    "solar": 42219.13,
-    "savings": 115300.09,
+    "grid": 157416.57,
+    "solar": 42187.2,
+    "savings": 115229.37,
     "projected": true
    },
    {
     "date": "2044-02-29",
-    "grid": 158303.79,
-    "solar": 42430.83,
-    "savings": 115872.96,
+    "grid": 158200.51,
+    "solar": 42398.5,
+    "savings": 115802.01,
     "projected": true
    },
    {
     "date": "2044-03-31",
-    "grid": 159142.47,
-    "solar": 42657.13,
-    "savings": 116485.35,
+    "grid": 159038.52,
+    "solar": 42624.39,
+    "savings": 116414.13,
     "projected": true
    },
    {
     "date": "2044-04-30",
-    "grid": 159954.1,
-    "solar": 42876.13,
-    "savings": 117077.97,
+    "grid": 159849.5,
+    "solar": 42842.98,
+    "savings": 117006.52,
     "projected": true
    },
    {
     "date": "2044-05-31",
-    "grid": 160792.79,
-    "solar": 43102.43,
-    "savings": 117690.36,
+    "grid": 160687.51,
+    "solar": 43068.86,
+    "savings": 117618.64,
     "projected": true
    },
    {
     "date": "2044-06-30",
-    "grid": 161604.42,
-    "solar": 43321.43,
-    "savings": 118282.99,
+    "grid": 161498.48,
+    "solar": 43287.46,
+    "savings": 118211.03,
     "projected": true
    },
    {
     "date": "2044-07-31",
-    "grid": 162443.1,
-    "solar": 43547.73,
-    "savings": 118895.37,
+    "grid": 162336.49,
+    "solar": 43513.34,
+    "savings": 118823.15,
     "projected": true
    },
    {
     "date": "2044-08-31",
-    "grid": 163281.79,
-    "solar": 43774.03,
-    "savings": 119507.76,
+    "grid": 163174.5,
+    "solar": 43739.22,
+    "savings": 119435.28,
     "projected": true
    },
    {
     "date": "2044-09-30",
-    "grid": 164093.42,
-    "solar": 43993.03,
-    "savings": 120100.39,
+    "grid": 163985.48,
+    "solar": 43957.82,
+    "savings": 120027.66,
     "projected": true
    },
    {
     "date": "2044-10-26",
-    "grid": 164796.83,
-    "solar": 44182.83,
-    "savings": 120614.0,
+    "grid": 164688.33,
+    "solar": 44147.26,
+    "savings": 120541.06,
     "projected": true
    },
    {
     "date": "2044-10-31",
-    "grid": 164936.84,
-    "solar": 44221.01,
-    "savings": 120715.83,
+    "grid": 164828.22,
+    "solar": 44185.37,
+    "savings": 120642.85,
     "projected": true
    },
    {
     "date": "2044-11-30",
-    "grid": 165776.88,
-    "solar": 44450.06,
-    "savings": 121326.81,
+    "grid": 165667.58,
+    "solar": 44414.0,
+    "savings": 121253.58,
     "projected": true
    },
    {
     "date": "2044-12-31",
-    "grid": 166644.91,
-    "solar": 44686.75,
-    "savings": 121958.16,
+    "grid": 166534.92,
+    "solar": 44650.26,
+    "savings": 121884.66,
     "projected": true
    },
    {
     "date": "2045-01-31",
-    "grid": 167512.95,
-    "solar": 44923.44,
-    "savings": 122589.51,
+    "grid": 167402.26,
+    "solar": 44886.52,
+    "savings": 122515.75,
     "projected": true
    },
    {
     "date": "2045-02-28",
-    "grid": 168296.99,
-    "solar": 45137.22,
-    "savings": 123159.76,
+    "grid": 168185.67,
+    "solar": 45099.91,
+    "savings": 123085.76,
     "projected": true
    },
    {
     "date": "2045-03-31",
-    "grid": 169165.02,
-    "solar": 45373.91,
-    "savings": 123791.11,
+    "grid": 169053.01,
+    "solar": 45336.16,
+    "savings": 123716.84,
     "projected": true
    },
    {
     "date": "2045-04-30",
-    "grid": 170005.06,
-    "solar": 45602.96,
-    "savings": 124402.1,
+    "grid": 169892.37,
+    "solar": 45564.8,
+    "savings": 124327.57,
     "projected": true
    },
    {
     "date": "2045-05-31",
-    "grid": 170873.1,
-    "solar": 45839.65,
-    "savings": 125033.45,
+    "grid": 170759.71,
+    "solar": 45801.05,
+    "savings": 124958.65,
     "projected": true
    },
    {
     "date": "2045-06-30",
-    "grid": 171713.14,
-    "solar": 46068.7,
-    "savings": 125644.43,
+    "grid": 171599.07,
+    "solar": 46029.69,
+    "savings": 125569.38,
     "projected": true
    },
    {
     "date": "2045-07-31",
-    "grid": 172581.17,
-    "solar": 46305.39,
-    "savings": 126275.78,
+    "grid": 172466.41,
+    "solar": 46265.94,
+    "savings": 126200.46,
     "projected": true
    },
    {
     "date": "2045-08-31",
-    "grid": 173449.21,
-    "solar": 46542.08,
-    "savings": 126907.13,
+    "grid": 173333.75,
+    "solar": 46502.2,
+    "savings": 126831.55,
     "projected": true
    },
    {
     "date": "2045-09-30",
-    "grid": 174289.25,
-    "solar": 46771.13,
-    "savings": 127518.12,
+    "grid": 174173.11,
+    "solar": 46730.83,
+    "savings": 127442.28,
     "projected": true
    },
    {
     "date": "2045-10-26",
-    "grid": 175017.28,
-    "solar": 46969.64,
-    "savings": 128047.64,
+    "grid": 174900.56,
+    "solar": 46928.98,
+    "savings": 127971.57,
     "projected": true
    },
    {
     "date": "2045-10-31",
-    "grid": 175162.19,
-    "solar": 47009.55,
-    "savings": 128152.64,
+    "grid": 175045.35,
+    "solar": 46968.82,
+    "savings": 128076.53,
     "projected": true
    },
    {
     "date": "2045-11-30",
-    "grid": 176031.63,
-    "solar": 47249.0,
-    "savings": 128782.63,
+    "grid": 175914.09,
+    "solar": 47207.83,
+    "savings": 128706.25,
     "projected": true
    },
    {
     "date": "2045-12-31",
-    "grid": 176930.05,
-    "solar": 47496.42,
-    "savings": 129433.62,
+    "grid": 176811.78,
+    "solar": 47454.81,
+    "savings": 129356.97,
     "projected": true
    },
    {
     "date": "2046-01-31",
-    "grid": 177828.47,
-    "solar": 47743.85,
-    "savings": 130084.62,
+    "grid": 177709.48,
+    "solar": 47701.79,
+    "savings": 130007.69,
     "projected": true
    },
    {
     "date": "2046-02-28",
-    "grid": 178639.94,
-    "solar": 47967.33,
-    "savings": 130672.61,
+    "grid": 178520.3,
+    "solar": 47924.87,
+    "savings": 130595.43,
     "projected": true
    },
    {
     "date": "2046-03-31",
-    "grid": 179538.36,
-    "solar": 48214.76,
-    "savings": 131323.61,
+    "grid": 179418.0,
+    "solar": 48171.85,
+    "savings": 131246.15,
     "projected": true
    },
    {
     "date": "2046-04-30",
-    "grid": 180407.8,
-    "solar": 48454.2,
-    "savings": 131953.6,
+    "grid": 180286.74,
+    "solar": 48410.86,
+    "savings": 131875.88,
     "projected": true
    },
    {
     "date": "2046-05-31",
-    "grid": 181306.22,
-    "solar": 48701.63,
-    "savings": 132604.6,
+    "grid": 181184.44,
+    "solar": 48657.84,
+    "savings": 132526.6,
     "projected": true
    },
    {
     "date": "2046-06-30",
-    "grid": 182175.66,
-    "solar": 48941.07,
-    "savings": 133234.59,
+    "grid": 182053.18,
+    "solar": 48896.85,
+    "savings": 133156.32,
     "projected": true
    },
    {
     "date": "2046-07-31",
-    "grid": 183074.08,
-    "solar": 49188.5,
-    "savings": 133885.58,
+    "grid": 182950.87,
+    "solar": 49143.83,
+    "savings": 133807.04,
     "projected": true
    },
    {
     "date": "2046-08-31",
-    "grid": 183972.5,
-    "solar": 49435.92,
-    "savings": 134536.58,
+    "grid": 183848.57,
+    "solar": 49390.81,
+    "savings": 134457.76,
     "projected": true
    },
    {
     "date": "2046-09-02",
-    "grid": 184030.46,
-    "solar": 49451.88,
-    "savings": 134578.58,
+    "grid": 183906.49,
+    "solar": 49406.74,
+    "savings": 134499.74,
     "projected": true
    }
   ],
@@ -2821,7 +2821,7 @@
    "label": "Oct 2026 - Oct 2027",
    "start": "2026-10-27",
    "end": "2027-10-26",
-   "savings": 5741.88,
+   "savings": 5738.24,
    "kind": "forecast",
    "estimated": false,
    "forecast": true
@@ -3166,222 +3166,222 @@
   },
   {
    "date": "2026-10-31",
-   "cum": 31557.96,
+   "cum": 31557.91,
    "projected": true
   },
   {
    "date": "2026-11-30",
-   "cum": 32029.9,
+   "cum": 32029.55,
    "projected": true
   },
   {
    "date": "2026-12-31",
-   "cum": 32517.56,
+   "cum": 32516.9,
    "projected": true
   },
   {
    "date": "2027-01-31",
-   "cum": 33005.23,
+   "cum": 33004.26,
    "projected": true
   },
   {
    "date": "2027-02-28",
-   "cum": 33445.7,
+   "cum": 33444.46,
    "projected": true
   },
   {
    "date": "2027-03-31",
-   "cum": 33933.37,
+   "cum": 33931.81,
    "projected": true
   },
   {
    "date": "2027-04-30",
-   "cum": 34405.31,
+   "cum": 34403.45,
    "projected": true
   },
   {
    "date": "2027-05-31",
-   "cum": 34892.97,
+   "cum": 34890.81,
    "projected": true
   },
   {
    "date": "2027-06-30",
-   "cum": 35364.91,
+   "cum": 35362.44,
    "projected": true
   },
   {
    "date": "2027-07-31",
-   "cum": 35852.57,
+   "cum": 35849.8,
    "projected": true
   },
   {
    "date": "2027-08-31",
-   "cum": 36340.24,
+   "cum": 36337.16,
    "projected": true
   },
   {
    "date": "2027-09-30",
-   "cum": 36812.18,
+   "cum": 36808.79,
    "projected": true
   },
   {
    "date": "2027-10-26",
-   "cum": 37221.19,
+   "cum": 37217.54,
    "projected": true
   },
   {
    "date": "2027-10-31",
-   "cum": 37302.06,
+   "cum": 37298.36,
    "projected": true
   },
   {
    "date": "2027-11-30",
-   "cum": 37787.31,
+   "cum": 37783.3,
    "projected": true
   },
   {
    "date": "2027-12-31",
-   "cum": 38288.72,
+   "cum": 38284.39,
    "projected": true
   },
   {
    "date": "2028-01-31",
-   "cum": 38790.14,
+   "cum": 38785.49,
    "projected": true
   },
   {
    "date": "2028-02-29",
-   "cum": 39259.21,
+   "cum": 39254.26,
    "projected": true
   },
   {
    "date": "2028-03-31",
-   "cum": 39760.63,
+   "cum": 39755.35,
    "projected": true
   },
   {
    "date": "2028-04-30",
-   "cum": 40245.88,
+   "cum": 40240.29,
    "projected": true
   },
   {
    "date": "2028-05-31",
-   "cum": 40747.3,
+   "cum": 40741.38,
    "projected": true
   },
   {
    "date": "2028-06-30",
-   "cum": 41232.54,
+   "cum": 41226.31,
    "projected": true
   },
   {
    "date": "2028-07-31",
-   "cum": 41733.96,
+   "cum": 41727.41,
    "projected": true
   },
   {
    "date": "2028-08-31",
-   "cum": 42235.38,
+   "cum": 42228.51,
    "projected": true
   },
   {
    "date": "2028-09-30",
-   "cum": 42720.62,
+   "cum": 42713.44,
    "projected": true
   },
   {
    "date": "2028-10-26",
-   "cum": 43141.17,
+   "cum": 43133.71,
    "projected": true
   },
   {
    "date": "2028-10-31",
-   "cum": 43224.55,
+   "cum": 43217.04,
    "projected": true
   },
   {
    "date": "2028-11-30",
-   "cum": 43724.87,
+   "cum": 43717.03,
    "projected": true
   },
   {
    "date": "2028-12-31",
-   "cum": 44241.86,
+   "cum": 44233.68,
    "projected": true
   },
   {
    "date": "2029-01-31",
-   "cum": 44758.85,
+   "cum": 44750.34,
    "projected": true
   },
   {
    "date": "2029-02-28",
-   "cum": 45225.81,
+   "cum": 45216.99,
    "projected": true
   },
   {
    "date": "2029-03-31",
-   "cum": 45742.8,
+   "cum": 45733.65,
    "projected": true
   },
   {
    "date": "2029-04-30",
-   "cum": 46243.11,
+   "cum": 46233.63,
    "projected": true
   },
   {
    "date": "2029-05-31",
-   "cum": 46760.1,
+   "cum": 46750.29,
    "projected": true
   },
   {
    "date": "2029-06-30",
-   "cum": 47260.42,
+   "cum": 47250.28,
    "projected": true
   },
   {
    "date": "2029-07-31",
-   "cum": 47777.41,
+   "cum": 47766.93,
    "projected": true
   },
   {
    "date": "2029-08-31",
-   "cum": 48294.4,
+   "cum": 48283.58,
    "projected": true
   },
   {
    "date": "2029-09-30",
-   "cum": 48794.71,
+   "cum": 48783.57,
    "projected": true
   },
   {
    "date": "2029-10-26",
-   "cum": 49228.32,
+   "cum": 49216.89,
    "projected": true
   },
   {
    "date": "2029-10-31",
-   "cum": 49314.3,
+   "cum": 49302.82,
    "projected": true
   },
   {
    "date": "2029-11-30",
-   "cum": 49830.22,
+   "cum": 49818.4,
    "projected": true
   },
   {
    "date": "2029-12-31",
-   "cum": 50363.34,
+   "cum": 50351.17,
    "projected": true
   },
   {
    "date": "2030-01-31",
-   "cum": 50896.46,
+   "cum": 50883.94,
    "projected": true
   },
   {
    "date": "2030-02-28",
-   "cum": 51377.98,
+   "cum": 51365.15,
    "projected": true
   }
  ]
