@@ -886,12 +886,12 @@
  },
  {
   "month": "2026-12",
-  "solar": 436.0,
-  "home": 1118.0,
-  "powerwall": 97.0,
-  "grid_in": 930.0,
-  "grid_out": 246.7,
-  "net_grid": 683.3,
+  "solar": 451.0,
+  "home": 1146.0,
+  "powerwall": 99.0,
+  "grid_in": 951.0,
+  "grid_out": 254.7,
+  "net_grid": 696.3,
   "ev": 0.0,
   "meter": false
  }
