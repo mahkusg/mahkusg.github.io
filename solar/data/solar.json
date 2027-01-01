@@ -590,5 +590,6 @@
  "ratio_high_sun": 0.991,
  "degradation": 0.005,
  "ytd_kwh": 0,
- "ytd_through": null
+ "ytd_through": "2026-12-31",
+ "ytd_started": false
 }

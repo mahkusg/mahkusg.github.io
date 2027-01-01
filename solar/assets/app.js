@@ -367,12 +367,12 @@ const NARROW = window.innerWidth < 600;   // phones: shorter labels, fewer on-ba
     const prevTxt = SO.prev_year_total != null ? ' ' + SO.prev_year + ' finished at <b>' + f0(SO.prev_year_total) + ' kWh</b>.' : '';
     $('sol-head').innerHTML = ytdOn
       ? ('This home has made <b>' + f0(SO.ytd_kwh) + ' kWh</b> of solar so far in ' + cy +
-         (ytdDate ? ' (through ' + ytdDate + ')' : ' (no complete ' + cy + ' day yet)') + '.' + prevTxt + ' Full-year projection: about <b>' + f0(T.calendar.likely) + ' kWh</b>' +
+         (SO.ytd_started === false || !ytdDate ? ' (no complete ' + cy + ' day yet)' : ' (through ' + ytdDate + ')') + '.' + prevTxt + ' Full-year projection: about <b>' + f0(T.calendar.likely) + ' kWh</b>' +
          ' (range ' + f0(T.calendar.low) + '–' + f0(T.calendar.high) + '). Next 12 months: about <b>' +
          f0(T.next12.likely) + ' kWh</b> (' + f0(T.next12.low) + '–' + f0(T.next12.high) + ').')
       : (cy + ' solar: about <b>' + f0(T.calendar.likely) + ' kWh</b> (range ' + f0(T.calendar.low) + '–' + f0(T.calendar.high) + '). ' +
          'Next 12 months: about <b>' + f0(T.next12.likely) + ' kWh</b> (' + f0(T.next12.low) + '–' + f0(T.next12.high) + ').');
-    const thruLbl = ytdOn ? (ytdDate || (mon[+SO.last_actual.slice(5) - 1] + ' ' + SO.last_actual.slice(0, 4))) : (mon[+SO.last_actual.slice(5) - 1] + ' ' + cy);
+    const thruLbl = ytdOn ? (SO.ytd_started === false ? (mon[+SO.last_actual.slice(5) - 1] + ' ' + SO.last_actual.slice(0, 4)) : (ytdDate || (mon[+SO.last_actual.slice(5) - 1] + ' ' + SO.last_actual.slice(0, 4)))) : (mon[+SO.last_actual.slice(5) - 1] + ' ' + cy);
     $('sol-legend').innerHTML = 'Solid bars = Tesla app actuals through ' + thruLbl + '. Hatched bars = forecast: the average of past years for that month ' +
       '(recent years count more), scaled by how ' + cy + ' compares with past years (' + Math.round(100 * SO.ratio_low_sun) + '% in the darker months, ' +
       Math.round(100 * SO.ratio_high_sun) + '% in the sunny months), with ' + (100 * SO.degradation).toFixed(1) + '%/yr for panel ageing. The shaded band is the lowest-to-highest of ' +
