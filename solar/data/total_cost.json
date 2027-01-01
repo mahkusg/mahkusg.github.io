@@ -51,7 +51,7 @@
     "name": "VPP payout (2026 season, final)",
     "short": "VPP payout\n2026 season\nfinal",
     "amount": -466.42,
-    "actual": false,
+    "actual": true,
     "low": null,
     "high": null
    }
