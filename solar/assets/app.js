@@ -20,6 +20,15 @@
     if (F) {
       const minMet = F.min_season_hours && F.hours_so_far >= F.min_season_hours;
       const nEv = V.seasons && V.seasons[String(V.current)] ? V.seasons[String(V.current)].events : null;
+      const ty = +(((D.roi && D.roi.today) || new Date().toISOString().slice(0, 10)).slice(0, 4));
+      const notStarted = ty > V.current && !(V.seasons && V.seasons[String(ty)] && V.seasons[String(ty)].events);
+      if (notStarted) {   // new calendar year before the May-Oct season: last season final, new season $0 so far (no projection)
+        $('vppc-t').textContent = 'VPP payout (' + ty + ' season)';
+        $('vppc-when').textContent = 'season starts in May';
+        $('vppc-big').textContent = '$0 so far';
+        $('vppc-small').innerHTML = 'The ' + ty + ' season has not started. ' + V.current + ' was the last completed season: <b>$' +
+          (+F.season_to_date).toFixed(2) + ' final</b>, paid ~Mar ' + (V.current + 1) + '.';
+      } else {
       $('vppc-t').textContent = 'VPP payout (' + V.current + ' season)';
       $('vppc-when').textContent = 'paid ' + (V.paid_label || ('~Mar ' + (V.current + 1)));
       const ended = ((((D.roi && D.roi.today) || new Date().toISOString().slice(0, 10)) > (V.current + '-10-31')));
@@ -28,19 +37,20 @@
         (+F.hours_so_far).toFixed(0) + ' of ' + F.min_season_hours + ' event-hours' +
         (minMet ? ' (minimum met)' : '') +
         (ended ? '. Season ended Oct 31; final total.' : '. Season runs through Oct 31; only earned payouts are shown.');
+      }
     } else if ($('vpp-card')) $('vpp-card').style.display = 'none';
   }
   {   // This year's total electricity cost card (from total_cost.json)
-    const TC = D.total_cost, Y = TC && TC.this, usd0 = v => '$' + Math.round(Math.abs(v)).toLocaleString();
+    const TC = D.total_cost, Y = TC && (TC.next || TC.this), usd0 = v => '$' + Math.round(Math.abs(v)).toLocaleString();
     if (Y && $('tcc-big')) {
       const ahead = Y.net < 0;
       $('tcc-t').textContent = "This year's electricity cost";
       $('tcc-when').textContent = (Y.label || '').replace(' - ', ' – ');
-      $('tcc-big').textContent = ahead ? ('about ' + usd0(Y.net) + ' ahead') : ('about ' + usd0(Y.net) + ' cost');
+      $('tcc-big').textContent = (ahead ? ('about ' + usd0(Y.net) + ' ahead') : ('about ' + usd0(Y.net) + ' cost')) + (TC.next ? ' (forecast)' : '');
       $('tcc-big').className = 'big ' + (ahead ? 'cr' : 'owe');
       $('tcc-small').innerHTML = 'Net for this home after PG&amp;E bills and true-up, climate credits, Valley Clean Energy, and VPP. ' +
         'Without solar + Powerwall the same electricity would have cost about ' + usd0(Y.without_solar) +
-        ' &mdash; about ' + usd0(Y.savings) + ' saved this true-up year.';
+        ' &mdash; about ' + usd0(Y.savings) + ' saved this true-up year (forecast for the full year).';
     } else if ($('tc-card')) $('tc-card').style.display = 'none';
   }
   $('n-pge-l').innerHTML = 'PG&amp;E true-up (' + c.nxt.pge_label + ')'; $('n-pge').textContent = c.nxt.pge;
@@ -162,10 +172,14 @@ const NARROW = window.innerWidth < 600;   // phones: shorter labels, fewer on-ba
         text: txt, textposition: 'outside', cliponaxis: false, constraintext: 'none', textfont: { size: NARROW ? 10 : 14 }, customdata: hov, hovertemplate: '%{customdata}<extra></extra>', showlegend: false }],
         Object.assign({}, baseLayout, { yaxis: { title: '$', tickprefix: '$', zeroline: true, zerolinecolor: '#333', zerolinewidth: 2 },
           xaxis: { type: 'category', tickfont: { size: NARROW ? 10 : 12 }, tickangle: NARROW ? -50 : 0 }, margin: { l: NARROW ? 50 : 60, r: 10, t: 30, b: NARROW ? 90 : 60 } }), cfg);
-      const T0 = TC.this;
-      $('tc-head').innerHTML = (T0.net < 0 ? '<b>This year, this home came out ' + money0(-T0.net) + ' ahead</b> (net electricity cost ' + money0(T0.net) + ')' : '<b>This year\'s electricity: net ' + money0(T0.net) + '</b>') +
-        ' &middot; next year (forecast): ' + (TC.next.net < 0 ? 'about ' + money0(-TC.next.net) + ' ahead.' : 'about ' + money0(TC.next.net) + ' cost.');
-      $('tc-legend').innerHTML = '<b>' + (k === 'this' ? 'This year' : 'Next year (forecast)') + ': ' + Y.label.replace(' - ', ' &ndash; ') + '</b> (PG&amp;E true-up year). ' +
+      const T0 = Y, cur = k === 'next';   // 'next' = the current true-up year (Oct 2026 - Oct 2027), shown as this year from Jan 2027
+      const aheadTxt = v => (v < 0 ? 'about ' + money0(-v) + ' ahead' : 'about ' + money0(v) + ' cost');
+      $('tc-head').innerHTML = cur
+        ? ('<b>This year (forecast), this home is on track to come out ' + (T0.net < 0 ? money0(-T0.net) + ' ahead' : money0(T0.net) + ' behind') + '</b> (net electricity cost ' + money0(T0.net) + ')' +
+           ' &middot; last year: ' + (TC.this.net < 0 ? money0(-TC.this.net) + ' ahead.' : money0(TC.this.net) + ' cost.'))
+        : ('<b>Last year, this home came out ' + (T0.net < 0 ? money0(-T0.net) + ' ahead' : money0(T0.net) + ' behind') + '</b> (net electricity cost ' + money0(T0.net) + ')' +
+           ' &middot; this year (forecast): ' + aheadTxt(TC.next.net) + '.');
+      $('tc-legend').innerHTML = '<b>' + (k === 'next' ? 'This year (forecast)' : 'Last year') + ': ' + Y.label.replace(' - ', ' &ndash; ') + '</b> (PG&amp;E true-up year). ' +
         'Red bars going up = what the owner pays (PG&amp;E monthly bills, the true-up); green bars going down = credits and payouts (state Climate Credits, Valley Clean Energy\'s annual payout, the Powerwall VPP payout). ' +
         'The dark bar is the net. Solid = actual, hatched = estimate. Electricity only: gas charges and the gas Climate Credit are left out. ' +
         (Y.bills_through ? 'Bills counted through the cycle ending ' + Y.bills_through + '.' : '') +
@@ -173,13 +187,13 @@ const NARROW = window.innerWidth < 600;   // phones: shorter labels, fewer on-ba
       document.querySelectorAll('#tc-toggle button').forEach(b => b.classList.toggle('on', b.dataset.k === k));
       if (Y.without_solar != null) {
         const est = k === 'next', r = Y.ws_rates || {}, c = v => (100 * (v || 0)).toFixed(0) + '\u00a2';
-        $('tc-head').innerHTML += ' That is <b>' + money0(T0.savings) + ' less</b> than this year would have cost this home without solar + Powerwall (' + money0(T0.without_solar) + ').';
-        Plotly.react('ch-nosolar', [{ type: 'bar', orientation: 'h', y: ['Actual net', 'Without solar<br>+ Powerwall'], x: [Y.net, Y.without_solar],
+        $('tc-head').innerHTML += ' That is <b>' + money0(T0.savings) + ' less</b> than ' + (cur ? 'this year' : 'last year') + ' would have cost this home without solar + Powerwall (' + money0(T0.without_solar) + ').';
+        Plotly.react('ch-nosolar', [{ type: 'bar', orientation: 'h', y: [est ? 'Forecast net' : 'Actual net', 'Without solar<br>+ Powerwall'], x: [Y.net, Y.without_solar],
           marker: { color: ['#1d2a3a', est ? 'rgba(120,120,120,.15)' : '#bbb'], line: { color: ['#1d2a3a', '#888'], width: 2 }, pattern: { shape: ['', est ? '/' : ''], fgcolor: '#888' } },
           text: [money0(Y.net), money0(Y.without_solar)], textposition: ['none', 'outside'], cliponaxis: false, hovertemplate: '%{y}: %{text}<extra></extra>', showlegend: false }],
           Object.assign({}, baseLayout, { title: { text: (est ? 'Expected savings: ' : 'Savings: ') + money0(Y.savings), x: 0.01, font: { size: 15 } },
             xaxis: { tickprefix: '$', zeroline: true, zerolinecolor: '#333' }, yaxis: { type: 'category' }, margin: { l: 110, r: 70, t: 40, b: 30 },
-            annotations: [{ x: Math.max(Y.net, 0), y: 'Actual net', text: '<b>' + money0(Y.net) + '</b>', showarrow: false, xanchor: 'left', xshift: 6 }] }), cfg);
+            annotations: [{ x: Math.max(Y.net, 0), y: est ? 'Forecast net' : 'Actual net', text: '<b>' + money0(Y.net) + '</b>', showarrow: false, xanchor: 'left', xshift: 6 }] }), cfg);
         $('ns-legend').innerHTML = 'Same electricity use (' + Y.ws_kwh.toLocaleString() + ' kWh: Tesla app home + EV) bought from PG&amp;E + Valley Clean Energy on E-TOU-D at that period\'s rates ' +
           '(all-in, summer ' + c(r.summer_peak) + ' peak / ' + c(r.summer_off) + ' off-peak, winter ' + c(r.winter_peak) + ' / ' + c(r.winter_off) + ' per kWh), plus the Base Services Charge from Mar 2026, ' +
           'minus the same Climate Credits. Assumes 20% of a weekday\'s home use falls in 5&ndash;8 pm and EV charging is off-peak.';
@@ -218,7 +232,7 @@ const NARROW = window.innerWidth < 600;   // phones: shorter labels, fewer on-ba
         rt.map(r => '<tr><td>' + r.year + (r.forecast ? ' (forecast)' : '') + '</td><td colspan="3">' + c(r.summer_peak) + ' / ' + c(r.summer_off) + ' &middot; ' + c(r.winter_peak) + ' / ' + c(r.winter_off) + '</td></tr>').join('');
     }
     document.querySelectorAll('#tc-toggle button').forEach(b => b.addEventListener('click', () => draw(b.dataset.k)));
-    draw('this');
+    draw('next');
   }
 
   // ---- 1) monthly energy
@@ -338,7 +352,7 @@ const NARROW = window.innerWidth < 600;   // phones: shorter labels, fewer on-ba
     Plotly.newPlot('ch-solar', [
       { type: 'scatter', mode: 'lines', x: mon, y: pmax, line: { width: 0 }, hoverinfo: 'skip', showlegend: false },
       { type: 'scatter', mode: 'lines', name: 'Range ' + py[0] + '–' + lastPrior, x: mon, y: pmin, fill: 'tonexty', fillcolor: 'rgba(37,99,235,.12)', line: { width: 0 }, hoverinfo: 'skip' },
-      { type: 'bar', name: cy + ' actual', x: mon, y: C.map((r, i) => (isA[i] ? r.likely : null)), marker: { color: '#f5b700' },
+      { type: 'bar', name: cy + ' actual', showlegend: isA.some(Boolean), x: mon, y: C.map((r, i) => (isA[i] ? r.likely : null)), marker: { color: '#f5b700' },
         customdata: tip, hovertemplate: '%{customdata}<extra></extra>' },
       { type: 'bar', name: cy + ' forecast (low–high)', x: mon, y: C.map((r, i) => (isA[i] ? null : r.likely)),
         marker: { color: 'rgba(245,183,0,.35)', line: { color: '#d4a400', width: 1.5 }, pattern: { shape: '/' } },
@@ -350,14 +364,15 @@ const NARROW = window.innerWidth < 600;   // phones: shorter labels, fewer on-ba
       xaxis: { categoryorder: 'array', categoryarray: mon } }), cfg);
     const ytdOn = D.site_config && D.site_config.solar_ytd && SO.ytd_kwh != null;
     const ytdDate = SO.ytd_through ? new Date(SO.ytd_through + 'T12:00:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }) : '';
+    const prevTxt = SO.prev_year_total != null ? ' ' + SO.prev_year + ' finished at <b>' + f0(SO.prev_year_total) + ' kWh</b>.' : '';
     $('sol-head').innerHTML = ytdOn
       ? ('This home has made <b>' + f0(SO.ytd_kwh) + ' kWh</b> of solar so far in ' + cy +
-         ' (through ' + ytdDate + '). Full-year projection: about <b>' + f0(T.calendar.likely) + ' kWh</b>' +
+         (ytdDate ? ' (through ' + ytdDate + ')' : ' (no complete ' + cy + ' day yet)') + '.' + prevTxt + ' Full-year projection: about <b>' + f0(T.calendar.likely) + ' kWh</b>' +
          ' (range ' + f0(T.calendar.low) + '–' + f0(T.calendar.high) + '). Next 12 months: about <b>' +
          f0(T.next12.likely) + ' kWh</b> (' + f0(T.next12.low) + '–' + f0(T.next12.high) + ').')
       : (cy + ' solar: about <b>' + f0(T.calendar.likely) + ' kWh</b> (range ' + f0(T.calendar.low) + '–' + f0(T.calendar.high) + '). ' +
          'Next 12 months: about <b>' + f0(T.next12.likely) + ' kWh</b> (' + f0(T.next12.low) + '–' + f0(T.next12.high) + ').');
-    const thruLbl = ytdOn && ytdDate ? ytdDate : (mon[+SO.last_actual.slice(5) - 1] + ' ' + cy);
+    const thruLbl = ytdOn ? (ytdDate || (mon[+SO.last_actual.slice(5) - 1] + ' ' + SO.last_actual.slice(0, 4))) : (mon[+SO.last_actual.slice(5) - 1] + ' ' + cy);
     $('sol-legend').innerHTML = 'Solid bars = Tesla app actuals through ' + thruLbl + '. Hatched bars = forecast: the average of past years for that month ' +
       '(recent years count more), scaled by how ' + cy + ' compares with past years (' + Math.round(100 * SO.ratio_low_sun) + '% in the darker months, ' +
       Math.round(100 * SO.ratio_high_sun) + '% in the sunny months), with ' + (100 * SO.degradation).toFixed(1) + '%/yr for panel ageing. The shaded band is the lowest-to-highest of ' +
@@ -393,10 +408,15 @@ const NARROW = window.innerWidth < 600;   // phones: shorter labels, fewer on-ba
   if (VP && VP.forecast) {
     const F = VP.forecast, cur = String(VP.current), usd = v => '$' + Math.round(v).toLocaleString();
     const ended = ((((D.roi && D.roi.today) || new Date().toISOString().slice(0, 10)) > (VP.current + '-10-31')));
-    $('vpp-head').innerHTML = '<b>' + cur + ' VPP: ' + usd(F.season_to_date) + (ended ? ' earned (final; season ended Oct 31)</b>' : ' earned so far</b>') + ' (paid ~Mar ' + (VP.current + 1) + '); ' +
+    const tyS = +(((D.roi && D.roi.today) || new Date().toISOString().slice(0, 10)).slice(0, 4));
+    const nsS = tyS > VP.current && !(VP.seasons && VP.seasons[String(tyS)] && VP.seasons[String(tyS)].events);
+    $('vpp-head').innerHTML = nsS
+      ? ('<b>' + cur + ' VPP: ' + usd(F.season_to_date) + ' earned (final; season ended Oct 31)</b> (paid ~Mar ' + (VP.current + 1) + '). ' +
+         tyS + ' season: <b>$0 so far</b>, not started (runs May&ndash;Oct ' + tyS + ').')
+      : ('<b>' + cur + ' VPP: ' + usd(F.season_to_date) + (ended ? ' earned (final; season ended Oct 31)</b>' : ' earned so far</b>') + ' (paid ~Mar ' + (VP.current + 1) + '); ' +
       (+F.hours_so_far).toFixed(0) + ' of ' + F.min_season_hours + ' event-hours' +
       (F.hours_so_far >= F.min_season_hours ? ' (minimum met)' : '') +
-      (ended ? '. Final season total.' : '. Season runs through Oct 31; the chart shows earned events only.');
+      (ended ? '. Final season total.' : '. Season runs through Oct 31; the chart shows earned events only.'));
     const colr = { '2025': '#2563eb', '2026': '#1e8449' };
     const fmtD = d => new Date(d + 'T12:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
     const tr = [], cats = [], hrs = {};
@@ -416,7 +436,7 @@ const NARROW = window.innerWidth < 600;   // phones: shorter labels, fewer on-ba
         ticktext: cats.map(c => NARROW ? c.slice(0, -3) : (c.slice(0, -3) + '<br>' + hrs[c] + ' h')) },
       margin: NARROW ? { l: 45, r: 5, t: 30, b: 70 } : { l: 60, r: 20, t: 30, b: 60 }, legend: { orientation: 'h', y: -0.2 } }), cfg);
     $('vpp-table').innerHTML = '<table class="vpp"><tr><th>Season (May&ndash;Oct)</th><th>Events</th><th>Event hours</th><th>VPP payout</th><th>Paid</th></tr>' +
-      VP.table.map(r => '<tr>' + r.map(c => '<td>' + c + '</td>').join('') + '</tr>').join('') + '</table>';
+      VP.table.concat(nsS ? [[tyS + ' season', '0', '0 h', '$0 so far (not started)', '~Mar ' + (tyS + 1)]] : []).map(r => '<tr>' + r.map(c => '<td>' + c + '</td>').join('') + '</tr>').join('') + '</table>';
     $('vpp-legend').innerHTML = (VP.normal_note ? '<b>' + VP.normal_note + '</b><br>' : '') + 'During a grid emergency the Powerwalls send their stored energy to the grid (usually 5&ndash;8 pm). The 2025 events ran on the original Powerwall&nbsp;2s; the 2026 events (from Aug 3) ran on the Powerwall&nbsp;3s that replaced them in July 2026. The owner gets $' + VP.pay_rate.toFixed(2) +
       ' for each kWh above what the home normally sends at that time (the average of the same hours on the 10 most recent similar non-event days, which is close to 0). ' +
       'Events are found in PG&amp;E\'s meter data' + ((F.tesla_5min_days || []).length ? ' (' + F.tesla_5min_days.map(fmtD).join(', ') +
